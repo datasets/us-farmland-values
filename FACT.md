@@ -1,6 +1,6 @@
 # Fact check: us-farmland-values
 
-Claims (README "What stands out"): US cropland averaged $6,020 an acre in 2026, up 48% from $4,060 in 2020, the last year it fell (from $4,100 in 2019). 1997: $1,270, so 2026 is 4.7 times as high (nominal). The US average fell in only four years: 2009, 2016, 2017, 2020. Highest cropland value per acre in 2026: Rhode Island $34,300, then Massachusetts $26,600 and Connecticut $23,200; Iowa $10,700 and Illinois $10,200; cheapest Montana $1,350 (all 48 states have a 2026 cropland value). Highest irrigated cropland 2026: California $21,500. Lead paragraph: 2026 US farm real estate $4,500, pasture $2,000.
+Claims (README "What stands out"): US cropland averaged $6,020 an acre in 2026, up 48% from $4,060 in 2020, the last year it fell (from $4,100 in 2019). 1997: $1,270, so 2026 is 4.7 times as high (nominal). The US average fell in only four years: 2009, 2016, 2017, 2020. Highest cropland value per acre in 2026 among the 48 contiguous states: Rhode Island $34,300, then Massachusetts $26,600 and Connecticut $23,200; within the Corn Belt, Iowa $10,700 and Illinois $10,200; cheapest Montana $1,350 (all 48 states have a 2026 cropland value). Highest published irrigated-cropland average in 2026 among the 20 states with numeric estimates: California $21,500. Lead paragraph: 2026 US farm real estate $4,500, pasture $2,000.
 
 Recompute (run in the dataset root):
 

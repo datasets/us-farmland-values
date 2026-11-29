@@ -1,12 +1,12 @@
-What an acre of US farmland is worth, by state, every year from 1997 to 2026: the average value per acre of farm real estate (land and buildings), cropland (all, irrigated and non-irrigated) and pasture, for each state, the ten USDA farm production regions and the 48 contiguous states. Values are in US dollars of the time (nominal), as published by the USDA National Agricultural Statistics Service (NASS) in its annual Land Values reports. In 2026 US farm real estate averaged $4,500 an acre, cropland $6,020 and pasture $2,000.
+Annual farmland value estimates for 1997–2026, covering farm real estate (land and buildings), cropland and pasture in the 48 contiguous states, ten USDA farm production regions and the contiguous-US aggregate. Some small Northeast states are grouped for cropland and pasture through 2020. Irrigated and non-irrigated cropland are separate state-only series with narrower coverage. Values are in US dollars of the time (nominal), as published by the USDA National Agricultural Statistics Service (NASS) in its annual Land Values reports. In 2026 US farm real estate averaged $4,500 an acre, cropland $6,020 and pasture $2,000.
 
-This is a frozen snapshot, taken on 2026-11-29, built from the 27 Land Values reports from August 2001 to 31 July 2026. The next report is due in summer 2027 and is not included.
+This is a frozen snapshot, taken on 2026-11-29, built from the 27 Land Values reports from August 2001 to 31 July 2026. Reports released after this snapshot are not included.
 
 ## What stands out
 
 US cropland averaged $6,020 an acre in 2026, up 48% from $4,060 in 2020, the last year it fell (from $4,100 in 2019). In 1997 it was $1,270, so the 2026 figure is 4.7 times as high; these are nominal dollars, not adjusted for inflation. The average fell in only four years of the series: 2009, 2016, 2017 and 2020.
 
-The most valuable cropland per acre in 2026 was in Rhode Island ($34,300), followed by Massachusetts ($26,600) and Connecticut ($23,200): small states where farmland competes with homes. In the big farm states the leaders were Iowa ($10,700) and Illinois ($10,200). The cheapest was Montana, at $1,350. Irrigated cropland was worth most in California ($21,500 an acre).
+Among the 48 contiguous states, the highest average cropland values per acre in 2026 were Rhode Island ($34,300), Massachusetts ($26,600) and Connecticut ($23,200); Montana had the lowest ($1,350). These small-state per-acre averages do not indicate the total value or extent of cropland. Within the Corn Belt, Iowa ($10,700) and Illinois ($10,200) had the highest averages. California had the highest published irrigated-cropland average ($21,500) among the 20 states with numeric estimates; two other listed states had withheld estimates. All comparisons use nominal US dollars per acre.
 
 ## Data
 
@@ -22,8 +22,8 @@ The most valuable cropland per acre in 2026 was in Rhode Island ($34,300), follo
   - `cropland_irrigated`: cropland that "normally receives or has the potential to receive water by artificial means to supplement natural rainfall".
   - `cropland_non_irrigated`: cropland that "only receives water by natural rainfall".
   - `pasture`: "land that is normally grazed by livestock" (pasture, grazing and grassland).
-  - Definitions are quoted from the 2026 report. Irrigated and non-irrigated values are published only for the 22 states with significant irrigated acreage.
-- `usd_per_acre`: average value per acre, US dollars, nominal, as published. Never filled in or estimated.
+  - Definitions are quoted from the 2026 report. Irrigated cropland has rows for 22 states with significant irrigated acreage; non-irrigated cropland has rows for 20, excluding Arizona and Nevada. Some estimates are withheld.
+- `usd_per_acre`: NASS's average value estimate per acre in nominal US dollars, reproduced as published without imputation or interpolation.
 - `report_released`: release date of the NASS report the value comes from.
 - `note`: why a value is missing, and NASS's footnotes on the row.
 
@@ -31,18 +31,18 @@ Regions (as listed in the 2026 report): Northeast (Connecticut, Delaware, Maine,
 
 ### How each year is chosen
 
-Each report publishes five years, and later reports revise earlier ones: NASS revises the previous year every year, and older years after each Census of Agriculture (the June 2014 report, for example, revised 2009-2013). For each land type and year, this dataset takes every row from the most recent report that publishes that year, so 2022-2026 come from the July 2026 report, 2021 from the August 2025 report, 2009 from the June 2014 revision, and 1997 from the August 2001 report. `report_released` records which. `scripts/build.mjs` also checks that the "all cropland" lines in the irrigated tables match the cropland table in every report (no mismatches).
+Each report publishes five years, and later reports revise earlier ones: NASS may revise the preceding year's estimates annually and non-census-year estimates after each Census of Agriculture (the June 2014 report, for example, revised 2009-2013). For each land type and year, this dataset takes every row from the most recent report that publishes that year, so 2022-2026 come from the July 2026 report, 2021 from the August 2025 report, 2009 from the June 2014 revision, and 1997 from the August 2001 report. `report_released` records which. `scripts/build.mjs` also checks that the "all cropland" lines in the irrigated tables match the cropland table in every report (no mismatches).
 
 ## Caveats
 
 - **Nominal dollars.** Values are not adjusted for inflation; the rise since 1997 is partly general price inflation.
-- **"United States" is the 48 contiguous states**: NASS excludes Alaska and Hawaii, and never publishes values for them.
+- **"United States" is the 48 contiguous states**: the national estimates in these archived Land Values tables exclude Alaska and Hawaii, and this dataset contains neither state.
 - **Missing values**: 159 values were withheld by NASS "to avoid disclosing data for individual operations" (marked (D) in the reports), most often for Nevada (41), Oklahoma (18, irrigated cropland), South Dakota (17, irrigated cropland) and Arizona (16). They are left empty.
 - **Small Northeast states**: until 2020, NASS published cropland and pasture for some small Northeast states only as one group (`Other Northeast states`); the `note` lists the states the report says it includes, which changed over time (for example Delaware and Maryland moved in and out). From 2021 onwards (the 2025 and 2026 reports) every state is published separately, some withheld.
 - **Reservation land**: values for Arizona, Nevada, New Mexico and Utah exclude American Indian reservation land (NASS footnote, in `note`).
-- **Irrigated below non-irrigated**: in Louisiana (every year 1997-2024) and in some years for Georgia and Mississippi, irrigated cropland is valued below non-irrigated. That is what NASS publishes; it is not an error in this dataset.
+- **Irrigated below non-irrigated**: comparing nominal US dollars per acre, Louisiana's irrigated-cropland average is below its non-irrigated average in every year from 1997 through 2024; this also occurs in some years for Georgia and Mississippi. These differences reproduce the NASS estimates.
 - **Reference date**: reports up to 2010 label values "January 1" of the year; later reports give no date, and the 2026 report says the estimates "reflect an average of land values for the year", from a survey run April to June. Values for 1997-2006 in this dataset come from reports with the January 1 label.
-- **Estimates, not sale prices**: values come from NASS's annual survey of about 30,000 operators' own estimates of what their land would sell for, reviewed by NASS. Regional and US values are weighted by each state's cropland and pasture acreage from the most recent Census of Agriculture.
+- **Estimates, not sale prices**: these are NASS estimates rather than observed transaction prices. The 2026 report describes an April–June Agricultural Land Values Survey of approximately 30,000 operations, reviewed alongside other information by NASS. It states that regional and US estimates are weighted by each state's cropland and pasture acreage from the most recent Census of Agriculture.
 
 ## Source and licence
 

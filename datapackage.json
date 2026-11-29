@@ -1,7 +1,7 @@
 {
   "name": "us-farmland-values",
   "title": "US Farmland Values per Acre by State, 1997-2026 (USDA NASS)",
-  "description": "Average value per acre of US farm real estate (land and buildings), cropland (all, irrigated and non-irrigated) and pasture, for each state, the ten USDA farm production regions and the 48 contiguous states, every year from 1997 to 2026, in nominal US dollars as published. Source: USDA National Agricultural Statistics Service (NASS), Land Values annual summaries (August 2001 to July 2026), taking each year from the most recent report that publishes it.",
+  "description": "USDA NASS average farmland value estimates per acre, 1997–2026, in nominal US dollars. Farm real estate, cropland and pasture cover the 48 contiguous states, ten farm production regions and the contiguous-US aggregate, with some small Northeast states grouped for cropland and pasture through 2020. Irrigated cropland has rows for 22 states and non-irrigated cropland for 20; some estimates are withheld. Each land type and year uses the most recent archived Land Values report containing it, from reports released August 2001–July 2026.",
   "status": "structured",
   "licenses": [
     {

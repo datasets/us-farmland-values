@@ -1,0 +1,19 @@
+# Promotion pack: us-farmland-values
+
+Dataset: https://datahub.io/core/us-farmland-values
+
+## One-liner
+
+What an acre of US farmland is worth, by state and region, every year from 1997 to 2026: farm real estate, cropland (irrigated and not) and pasture, from 27 USDA NASS Land Values reports, each year taken from the latest revision. One tidy CSV, nominal dollars, public domain.
+
+## Short post
+
+US cropland averaged $6,020 an acre in 2026, up 48% from $4,060 in 2020 and 4.7 times the $1,270 of 1997 (nominal dollars). Priciest: Rhode Island at $34,300 an acre; cheapest: Montana at $1,350. USDA NASS land values by state, 1997-2026, tidy CSV: https://datahub.io/core/us-farmland-values
+
+## Second angle
+
+In the Corn Belt's big two, an acre of cropland is now worth more than $10,000: Iowa $10,700 and Illinois $10,200 in 2026. US cropland values have fallen in only four years since 1997 (2009, 2016, 2017, 2020). https://datahub.io/core/us-farmland-values
+
+## Numbers used
+
+All from FACT.md (cropland, US$ per acre, nominal): US 2026 6,020; 2020 4,060; 2019 4,100; 1997 1,270; 2026/2020 +48.3%; 2026/1997 4.74x; falls 2009, 2016, 2017, 2020; Rhode Island 2026 34,300; Montana 2026 1,350; Iowa 2026 10,700; Illinois 2026 10,200.

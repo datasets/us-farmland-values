@@ -1,0 +1,66 @@
+3,"t","Agricultural Land Values: Released August 2, 2002, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+3,"t","Irrigated and Non-Irrigated Cropland:  Average Value per Acre,"
+3,"t","by State, January 1, 1998-2002 1/"
+3,"h","","","","","","",""
+3,"h","","","","","","","Change"
+3,"h","State and Land Type","1998","1999","2000","2001","2002","01-02"
+3,"h","","","","","","",""
+3,"u","","Dollars","Dollars","Dollars","Dollars","Dollars","Percent"
+3,"d","Corn Belt:",,,,,,
+3,"d","  MO All Cropland",1130,1190,1290,1390,1470,5.8
+3,"d","     Irrigated",1670,1820,1910,1940,2040,5.2
+3,"d","     Non-Irrigated",1090,1150,1250,1350,1430,5.9
+3,"d","",,,,,,
+3,"d","Northern Plains:",,,,,,
+3,"d","  KS All Cropland",655,659,666,680,691,1.6
+3,"d","     Irrigated",1010,1020,1030,1080,1100,1.9
+3,"d","     Non-Irrigated",620,623,630,640,650,1.6
+3,"d","",,,,,,
+3,"d","  NE All Cropland",1040,1080,1110,"*1170",1210,3.4
+3,"d","     Irrigated",1510,1550,1580,1600,1640,2.5
+3,"d","     Non-Irrigated",799,840,860,"*950",980,3.2
+3,"d","",,,,,,
+3,"d","  SD All Cropland",480,491,510,555,605,9.0
+3,"d","     Irrigated",810,770,740,780,850,9.0
+3,"d","     Non-Irrigated",473,485,505,550,600,9.1
+3,"d","",,,,,,
+3,"d","Southeast:",,,,,,
+3,"d","  FL All Cropland",3230,3190,3340,3540,3690,4.2
+3,"d","     Irrigated",4000,3950,4120,4370,4520,3.4
+3,"d","     Non-Irrigated",1600,1600,1680,1800,1950,8.3
+3,"d","",,,,,,
+3,"d","  GA All Cropland",1140,1250,1400,1530,1660,8.5
+3,"d","     Irrigated",1290,1380,1500,1700,1800,5.9
+3,"d","     Non-Irrigated",1110,1220,1380,1500,1630,8.7
+3,"d","",,,,,,
+3,"d","Delta States:",,,,,,
+3,"d","  AR All Cropland",1030,1080,1080,1140,1160,1.8
+3,"d","     Irrigated",1140,1180,1190,1260,1310,4.0
+3,"d","     Non-Irrigated",940,1000,980,1030,1030,0.0
+3,"d","",,,,,,
+3,"d","  LA All Cropland",1060,1060,1110,"*1160",1200,3.4
+3,"d","     Irrigated",928,990,1060,1070,1100,2.8
+3,"d","     Non-Irrigated",1100,1080,1120,"*1180",1230,4.2
+3,"d","",,,,,,
+3,"d","  MS All Cropland",878,925,983,"*1040",1080,3.8
+3,"d","     Irrigated",1010,1080,1100,1120,1170,4.5
+3,"d","     Non-Irrigated",840,880,950,"*1020",1060,3.9
+3,"d","",,,,,,
+3,"d","Southern Plains:",,,,,,
+3,"d","  OK All Cropland",577,558,548,"*581",620,6.7
+3,"d","     Irrigated",810,790,780,"*780",800,2.6
+3,"d","     Non-Irrigated",564,545,535,"*570",610,7.0
+3,"d","",,,,,,
+3,"d","  TX All Cropland",701,728,770,"*801",833,4.0
+3,"d","     Irrigated",780,830,880,"*880",920,4.5
+3,"d","     Non-Irrigated",680,700,740,"*780",810,3.8
+3,"d","",,,,,,
+3,"d","Mountain:",,,,,,
+3,"d","  AZ All Cropland",3800,4100,4600,"*5400",6000,11.1
+3,"d","     Irrigated",3800,4100,4600,"*5400",6000,11.1
+3,"d","",,,,,,
+3,"d","  CO All Cropland",809,833,887,911,929,2.0
+3,"d","     Irrigated",1580,1600,1700,1750,1800,2.9
+3,"d","     Non-Irrigated",395,420,450,460,460,0.0
+3,"c",""
+3,"c","See footnote(s) at end of table.","--continued"

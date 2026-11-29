@@ -1,0 +1,40 @@
+5,"t","Land Values 2017 Summary: Released August 3, 2017, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+5,"t","Pasture Average Value per Acre – Region, State, and United States: 2013-2017"
+5,"h","","","","","","",""
+5,"h","","","","","","","Change"
+5,"h","Region and State","2013","2014","2015","2016","2017","2016-2017"
+5,"h","","","","","","",""
+5,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+5,"d","Northeast",3370,3460,3480,3390,3420,0.9
+5,"d","  Maryland 1/","(D)",6000,6000,6100,6100,-
+5,"d","  New Jersey",13500,13500,13500,12500,12500,-
+5,"d","  New York",1240,1330,1430,1400,1400,-
+5,"d","  Pennsylvania",2770,2900,2850,2700,2800,3.7
+5,"d","  Other States 2/",5840,5790,5840,5850,5850,-
+5,"d","",,,,,,
+5,"d","Lake",1870,1950,2060,2050,2080,1.5
+5,"d","  Michigan",2420,2500,2680,2600,2550,-1.9
+5,"d","  Minnesota",1580,1600,1700,1650,1700,3.0
+5,"d","  Wisconsin",2000,2150,2250,2300,2350,2.2
+5,"d","",,,,,,
+5,"d","Corn Belt",2290,2360,2440,2420,2380,-1.7
+5,"d","  Illinois",3370,3400,3550,3400,3300,-2.9
+5,"d","  Indiana",2500,2550,2600,2600,2590,-0.4
+5,"d","  Iowa",3220,3400,3400,3400,3100,-8.8
+5,"d","  Missouri",1790,1850,1950,1930,1970,2.1
+5,"d","  Ohio",3010,3100,3140,3100,3050,-1.6
+5,"d","",,,,,,
+5,"d","Northern Plains",754,954,1020,1020,1040,2.0
+5,"d","  Kansas",1150,1300,1390,1290,1280,-0.8
+5,"d","  Nebraska",643,900,870,910,930,2.2
+5,"d","  North Dakota",578,750,850,830,850,2.4
+5,"d","  South Dakota",667,860,980,1020,1060,3.9
+5,"d","",,,,,,
+5,"d","Appalachian",3210,3280,3340,3320,3340,0.6
+5,"d","  Kentucky",2560,2700,2750,2730,2760,1.1
+5,"d","  North Carolina",4530,4760,4700,4700,4700,-
+5,"d","  Tennessee",3380,3400,3500,3540,3580,1.1
+5,"d","  Virginia",3930,3930,4000,3930,3930,-
+5,"d","  West Virginia",1990,2000,2020,2020,2040,1.0
+5,"c",""
+5,"c","See footnote(s) at end of table.","--continued"

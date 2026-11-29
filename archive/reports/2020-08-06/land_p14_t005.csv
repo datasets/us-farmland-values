@@ -1,0 +1,40 @@
+5,"t","Land Values 2020 Summary: Released August 6, 2020, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+5,"t","Pasture Average Value per Acre – Regions, States, and United States: 2016-2020"
+5,"h","","","","","","",""
+5,"h","","","","","","","Change"
+5,"h","Region and State","2016","2017","2018","2019","2020","2019-2020"
+5,"h","","","","","","",""
+5,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+5,"d","Northeast",3550,3640,3770,3870,3900,0.8
+5,"d","  Maryland",6450,6580,"(D)","(D)","(D)","(X)"
+5,"d","  New Jersey",13000,13100,13300,13400,13300,-0.7
+5,"d","  New York",1460,1480,1560,1530,1540,0.7
+5,"d","  Pennsylvania",2860,3020,3140,3290,3370,2.4
+5,"d","  Other States 1/",6040,6160,6410,6530,6520,-0.2
+5,"d","",,,,,,
+5,"d","Lake States",2020,2050,2080,2080,2050,-1.4
+5,"d","  Michigan",2650,2620,2600,2590,2600,0.4
+5,"d","  Minnesota",1680,1740,1750,1700,1680,-1.2
+5,"d","  Wisconsin",2190,2200,2260,2310,2250,-2.6
+5,"d","",,,,,,
+5,"d","Corn Belt",2330,2260,2320,2330,2340,0.4
+5,"d","  Illinois",3350,3240,3200,3170,3200,0.9
+5,"d","  Indiana",2480,2430,2430,2450,2400,-2.0
+5,"d","  Iowa",3190,2850,2790,2720,2690,-1.1
+5,"d","  Missouri",1830,1830,1920,1980,2000,1.0
+5,"d","  Ohio",3250,3240,3370,3350,3370,0.6
+5,"d","",,,,,,
+5,"d","Northern Plains",1000,1020,1040,1090,1080,-0.9
+5,"d","  Kansas",1310,1310,1320,1390,1370,-1.4
+5,"d","  Nebraska",891,904,975,1050,1040,-1.0
+5,"d","  North Dakota",794,804,776,820,790,-3.7
+5,"d","  South Dakota",993,1020,1040,1050,1050,-
+5,"d","",,,,,,
+5,"d","Appalachian",3440,3500,3530,3540,3550,0.3
+5,"d","  Kentucky",2880,2970,3000,3030,3050,0.7
+5,"d","  North Carolina",4810,4840,4830,4810,4780,-0.6
+5,"d","  Tennessee",3610,3670,3870,3860,3880,0.5
+5,"d","  Virginia",4090,4150,4050,4020,4000,-0.5
+5,"d","  West Virginia",2060,2100,2090,2120,2150,1.4
+5,"c",""
+5,"c","See footnote(s) at end of table.","--continued"

@@ -1,0 +1,38 @@
+4,"t","Agricultural Land Values 2000 Summary: Released August 2, 2001, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+4,"t","Irrigated and Non-Irrigated Cropland:  Average Value per Acre,"
+4,"t","by State, 1997-01 1/"
+4,"h","","","","","","",""
+4,"h","","","","","","","Change"
+4,"h","State and Land Type","1997","1998","1999","2000","2001","00-01"
+4,"h","","","","","","",""
+4,"u","","Dollars","Dollars","Dollars","Dollars","Dollars","Percent"
+4,"d","  ID Cropland",1320,1370,1420,1490,1570,5.4
+4,"d","     Irrigated",1700,1760,1820,1900,2020,6.3
+4,"d","     Non-Irrigated",660,680,730,770,790,2.6
+4,"d","  MT Cropland",458,463,461,486,502,3.3
+4,"d","     Irrigated",1290,1310,1310,1440,1500,4.2
+4,"d","     Non-Irrigated",340,343,340,350,360,2.9
+4,"d","  NV Cropland",1700,1850,1900,1900,2000,5.3
+4,"d","     Irrigated",1700,1850,1900,1900,2000,5.3
+4,"d","  NM Cropland",1330,1380,1420,1440,1500,4.2
+4,"d","     Irrigated",2400,2490,2550,2600,2700,3.8
+4,"d","     Non-Irrigated",247,255,260,260,275,5.8
+4,"d","  UT Cropland",2300,2390,2610,2740,2955,7.8
+4,"d","     Irrigated",2700,2800,3080,3250,3500,7.7
+4,"d","     Non-Irrigated",700,730,700,670,750,11.9
+4,"d","  WY Cropland",744,777,781,815,866,6.3
+4,"d","     Irrigated",900,940,940,980,1040,6.1
+4,"d","     Non-Irrigated",220,230,245,260,280,7.7
+4,"d","",,,,,,
+4,"d","Pacific:",,,,,,
+4,"d","  CA Cropland",5080,5260,5700,5960,5870,-1.5
+4,"d","     Irrigated",5400,5600,6100,6400,6300,-1.6
+4,"d","     Non-Irrigated",1830,1700,1580,1400,1400,0.0
+4,"d","  OR Cropland",1430,1430,1520,1570,1650,5.1
+4,"d","     Irrigated",2000,2000,2100,2150,2300,7.0
+4,"d","     Non-Irrigated",980,980,1050,1100,1120,1.8
+4,"d","  WA Cropland",1340,1430,1410,1340,1310,-2.2
+4,"d","     Irrigated",3200,3400,3600,3500,3400,-2.9
+4,"d","     Non-Irrigated",790,840,760,700,680,-2.9
+4,"c",""
+4,"f","1/  States not listed make all cropland estimates only."

@@ -1,0 +1,45 @@
+13,"t","Land Values 2016 Summary: Released August 5, 2016, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+13,"t","Value of Farmland and Buildings – Region, State, and United States: 2011-2015  (continued)"
+13,"t","[Total value of land and buildings is derived by multiplying average value per acre of farm real estate by the land in farms]"
+13,"h","","","","","","",""
+13,"h","","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings"
+13,"h","","","","","","",""
+13,"h","","","","","","","Change"
+13,"h","Region and state","2011","2012","2013","2014","2015","2014-2015"
+13,"h","","","","","","",""
+13,"u","","(million dollars)","(million dollars)","(million dollars)","(million dollars)","(million dollars)","(percent)"
+13,"d","Southeast",,,,,,
+13,"d","  Alabama",20826,21271,22500,23140,23144,-
+13,"d","  Florida",48479,49278,49660,49875,51030,2.3
+13,"d","  Georgia",35017,31296,31350,31020,30411,-2.0
+13,"d","  South Carolina",14900,14960,14811,15050,15050,-
+13,"d","",,,,,,
+13,"d","Delta States",,,,,,
+13,"d","  Arkansas",33428,36156,37260,39330,42090,7.0
+13,"d","  Louisiana",17270,18960,20018,20826,21700,4.2
+13,"d","  Mississippi",23980,24525,24743,25506,26136,2.5
+13,"d","",,,,,,
+13,"d","Southern Plains",,,,,,
+13,"d","  Oklahoma",43344,47128,49880,54194,58140,7.3
+13,"d","  Texas",219605,220038,218568,240500,252200,4.9
+13,"d","",,,,,,
+13,"d","Mountain",,,,,,
+13,"d","  Arizona 1/",13796,17960,18506,23922,24125,0.8
+13,"d","  Colorado",34760,37323,40576,42930,45648,6.3
+13,"d","  Idaho",23896,25252,26196,27848,29146,4.7
+13,"d","  Montana",43097,45448,47163,51342,53133,3.5
+13,"d","  Nevada 1/",4838,5071,5113,5566,5817,4.5
+13,"d","  New Mexico 1/",18814,20641,19929,20663,20310,-1.7
+13,"d","  Utah 1/",12773,12773,13439,15528,15669,0.9
+13,"d","  Wyoming",16800,17936,18120,19152,20064,4.8
+13,"d","",,,,,,
+13,"d","Pacific",,,,,,
+13,"d","  California",170752,176128,175950,186150,196350,5.5
+13,"d","  Oregon",30780,31948,32505,33620,34768,3.4
+13,"d","  Washington",30076,33222,34040,36750,39690,8.0
+13,"d","",,,,,,
+13,"d","United States 2/",2027677,2223067,2397034,2595159,2651697,2.2
+13,"c",""
+13,"f","-  Represents zero."
+13,"f","1/  Value of all land and buildings adjusted to include American Indian Reservation land value."
+13,"f","2/  Excludes Alaska and Hawaii."

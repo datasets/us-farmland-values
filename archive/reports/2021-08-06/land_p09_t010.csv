@@ -1,0 +1,41 @@
+10,"t","Land Values 2021 Summary: Released August 6, 2021, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+10,"t","Farm Real Estate Average Value per Acre – Regions, States, and United States: 2017-2021 (continued)"
+10,"h","","","","","","",""
+10,"h","","","","","","","Change"
+10,"h","Region and State","2017","2018","2019","2020","2021","2020-2021"
+10,"h","","","","","","",""
+10,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+10,"d","Southeast",3990,4050,4090,4120,4230,2.7
+10,"d","  Alabama",2910,2980,3100,3150,3200,1.6
+10,"d","  Florida",5860,5900,5950,5900,6020,2.0
+10,"d","  Georgia",3560,3510,3470,3500,3670,4.9
+10,"d","  South Carolina",3240,3310,3400,3500,3600,2.9
+10,"d","",,,,,,
+10,"d","Delta States",2920,3000,3100,3130,3180,1.6
+10,"d","  Arkansas",3110,3160,3320,3350,3390,1.2
+10,"d","  Louisiana",2960,3040,3120,3160,3220,1.9
+10,"d","  Mississippi",2660,2740,2800,2820,2860,1.4
+10,"d","",,,,,,
+10,"d","Southern Plains",1880,2000,2070,2110,2300,9.0
+10,"d","  Oklahoma",1750,1800,1870,1890,2020,6.9
+10,"d","  Texas",1920,2050,2120,2170,2380,9.7
+10,"d","",,,,,,
+10,"d","Mountain",1170,1200,1220,1240,1280,3.2
+10,"d","  Arizona 1/",3770,3780,3800,3850,3900,1.3
+10,"d","  Colorado",1540,1560,1570,1590,1610,1.3
+10,"d","  Idaho",2730,2870,3000,3110,3350,7.7
+10,"d","  Montana",917,916,915,915,930,1.6
+10,"d","  Nevada 1/",1020,1020,1020,1000,1010,1.0
+10,"d","  New Mexico 1/",558,565,570,575,600,4.3
+10,"d","  Utah 1/",2230,2310,2420,2450,2620,6.9
+10,"d","  Wyoming",712,726,740,750,790,5.3
+10,"d","",,,,,,
+10,"d","Pacific",5440,5610,5900,5910,6420,8.6
+10,"d","  California",8970,9350,10000,10000,10900,9.0
+10,"d","  Oregon",2360,2430,2500,2530,2790,10.3
+10,"d","  Washington",2760,2840,2820,2760,2900,5.1
+10,"d","",,,,,,
+10,"d","United States 2/",3030,3100,3160,3160,3380,7.0
+10,"c",""
+10,"f","1/ Excludes American Indian Reservation land."
+10,"f","2/ Excludes Alaska and Hawaii."

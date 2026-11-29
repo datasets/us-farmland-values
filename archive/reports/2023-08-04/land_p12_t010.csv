@@ -1,0 +1,42 @@
+10,"t","Land Values 2023 Summary: Released August 4, 2023, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+10,"t","Farm Real Estate Average Value per Acre – Regions, States, and United States: 2019-2023 (continued)"
+10,"h","","","","","","",""
+10,"h","","","","","","","Change"
+10,"h","Region and State","2019","2020","2021","2022","2023","2022-2023"
+10,"h","","","","","","",""
+10,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+10,"d","Southeast",4090,4120,4230,4580,4840,5.7
+10,"d","  Alabama",3100,3150,3200,3400,3500,2.9
+10,"d","  Florida",5950,5900,6020,6600,6900,4.5
+10,"d","  Georgia",3470,3500,3670,3960,4350,9.8
+10,"d","  South Carolina",3400,3500,3600,3800,4000,5.3
+10,"d","",,,,,,
+10,"d","Delta States",3100,3130,3180,3340,3400,1.8
+10,"d","  Arkansas",3320,3350,3390,3550,3600,1.4
+10,"d","  Louisiana",3120,3160,3220,3410,3500,2.6
+10,"d","  Mississippi",2800,2820,2860,3000,3060,2.0
+10,"d","",,,,,,
+10,"d","Southern Plains",2070,2110,2300,2560,2800,9.4
+10,"d","  Oklahoma",1870,1890,2020,2250,2450,8.9
+10,"d","  Texas",2120,2170,2380,2650,2900,9.4
+10,"d","",,,,,,
+10,"d","Mountain",1220,1240,1280,1390,1450,4.3
+10,"d","  Arizona 1/",3800,3850,3900,4200,4200,-
+10,"d","  Colorado",1570,1590,1610,1770,1950,10.2
+10,"d","  Idaho",3000,3110,3350,3700,3810,3.0
+10,"d","  Montana",915,915,930,1030,1070,3.9
+10,"d","  Nevada 1/",1020,1000,1010,1060,1060,-
+10,"d","  New Mexico 1/",570,575,600,610,610,-
+10,"d","  Utah 1/",2420,2450,2620,2810,2940,4.6
+10,"d","  Wyoming",740,750,790,850,880,3.5
+10,"d","",,,,,,
+10,"d","Pacific",5900,5910,6420,7040,7270,3.3
+10,"d","  California",10000,10000,10900,12000,12400,3.3
+10,"d","  Oregon",2500,2530,2790,3040,3180,4.6
+10,"d","  Washington",2820,2760,2900,3100,3190,2.9
+10,"d","",,,,,,
+10,"d","United States 2/",3160,3160,3380,3800,4080,7.4
+10,"c",""
+10,"f","-  Represents zero."
+10,"f","1/ Excludes American Indian Reservation land."
+10,"f","2/ Excludes Alaska and Hawaii."

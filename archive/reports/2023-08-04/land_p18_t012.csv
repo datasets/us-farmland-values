@@ -1,0 +1,44 @@
+12,"t","Land Values 2023 Summary: Released August 4, 2023, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+12,"t","Pasture Average Value per Acre – Regions, States, and United States: 2019-2023 (continued)"
+12,"h","","","","","","",""
+12,"h","","","","","","","Change"
+12,"h","Region and State","2019","2020","2021","2022","2023","2022-2023"
+12,"h","","","","","","",""
+12,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+12,"d","Southeast",4180,4230,4360,4680,5050,7.9
+12,"d","  Alabama",2590,2600,2650,2900,3000,3.4
+12,"d","  Florida",5360,5400,5530,5900,6500,10.2
+12,"d","  Georgia",3730,3820,4060,4400,4600,4.5
+12,"d","  South Carolina",3240,3300,3350,3550,3700,4.2
+12,"d","",,,,,,
+12,"d","Delta States",2620,2650,2700,2870,2940,2.4
+12,"d","  Arkansas",2610,2650,2700,2850,2900,1.8
+12,"d","  Louisiana",2830,2870,2950,3100,3190,2.9
+12,"d","  Mississippi",2430,2450,2480,2700,2770,2.6
+12,"d","",,,,,,
+12,"d","Southern Plains",1620,1640,1760,2000,2150,7.5
+12,"d","  Oklahoma",1460,1480,1600,1800,1950,8.3
+12,"d","  Texas",1660,1680,1800,2050,2200,7.3
+12,"d","",,,,,,
+12,"d","Mountain",683,687,717,783,808,3.2
+12,"d","  Arizona 2/","(D)","(D)","(D)","(D)","(D)","(X)"
+12,"d","  Colorado",845,845,875,940,980,4.3
+12,"d","  Idaho",1560,1610,1700,1970,2040,3.6
+12,"d","  Montana",680,680,700,775,800,3.2
+12,"d","  Nevada 2/","(D)","(D)","(D)","(D)","(D)","(X)"
+12,"d","  New Mexico 2/",417,420,440,480,490,2.1
+12,"d","  Utah 2/",1240,1240,1370,1470,1540,4.8
+12,"d","  Wyoming",575,580,610,660,670,1.5
+12,"d","",,,,,,
+12,"d","Pacific",1750,1750,1820,2060,2120,2.9
+12,"d","  California",3010,3000,3100,3550,3650,2.8
+12,"d","  Oregon",750,760,830,900,950,5.6
+12,"d","  Washington",766,740,750,820,835,1.8
+12,"d","",,,,,,
+12,"d","United States 3/",1400,1400,1480,1650,1760,6.7
+12,"c",""
+12,"f","(D)  Withheld to avoid disclosing data for individual operations."
+12,"f","(X)  Not applicable."
+12,"f","1/ Includes: Connecticut, Delaware, Maine, Maryland (beginning in 2018), Massachusetts, New Hampshire, Rhode Island, and Vermont."
+12,"f","2/ Excludes American Indian Reservation land."
+12,"f","3/ Excludes Alaska and Hawaii."

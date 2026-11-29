@@ -1,0 +1,186 @@
+{
+  "retrieved": "2026-11-29",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "file": "pages/esmis-agricultural-land-values.html",
+      "url": "https://esmis.nal.usda.gov/publication/agricultural-land-values",
+      "bytes": 48913,
+      "sha256": "447bee2a750be7683ac6a727ad8e72066de73d77b789c1c0b2da4e29b14e4c60"
+    },
+    {
+      "file": "pages/land0726.txt",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.txt",
+      "bytes": 50936,
+      "sha256": "6b3dc91d1d24e12d65ad9b2d7d98aa6a69a3c3e02561eea11e325b02b8d5ae4e"
+    },
+    {
+      "file": "pages/usc-title17-section105.html",
+      "url": "https://www.govinfo.gov/link/uscode/17/105?type=usc&year=mostrecent&link-type=html",
+      "bytes": 18316,
+      "sha256": "be9a8a2918c3f674506e80087565ce9f5479ea358394313daf02e3aa0a1491ba"
+    },
+    {
+      "file": "zips/land-values-2001-08-02.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/gb19f8372/9019s5204/AgriLandVa-08-02-2001_Land_Values.zip",
+      "bytes": 11620,
+      "sha256": "dc084c4fadeec396ff7f6f146bf65e5b939bb76ef9433c6675dc351f544f9d02"
+    },
+    {
+      "file": "zips/land-values-2002-08-02.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/st74ct181/q524jr535/AgriLandVa-08-02-2002_Land_Values.zip",
+      "bytes": 12448,
+      "sha256": "5a35b443c8d5ff7819b3f056dc0beacc001b97a34aa95fac1c799aa80a778305"
+    },
+    {
+      "file": "zips/land-values-2003-08-07.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/bv73c2995/d217qr917/AgriLandVa-08-07-2003_Land_Values_Cash_Rents.zip",
+      "bytes": 17236,
+      "sha256": "4a101c882651f86abf6d82871a7714de3ecca3e46f005804a53b78d3b417adff"
+    },
+    {
+      "file": "zips/land-values-2004-08-06.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/td96k498j/kh04ds417/AgriLandVa-08-06-2004_Land_Values_Cash_Rents.zip",
+      "bytes": 16730,
+      "sha256": "c1fa80b386d4e271b75313c168ea055890939c3ac7dae1d944d9a3ab59a4ae3b"
+    },
+    {
+      "file": "zips/land-values-2005-08-05.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/8336h446n/6t053j50k/AgriLandVa-08-05-2005_Land_Values_Cash_Rents.zip",
+      "bytes": 17457,
+      "sha256": "9a44f85d33677a83e0ec5f62a7ee1f73ceecad4395c475e2fad65e07f2a6f38f"
+    },
+    {
+      "file": "zips/land-values-2006-08-04.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/b2773z25b/5x21th955/AgriLandVa-08-04-2006.zip",
+      "bytes": 17899,
+      "sha256": "6bce48679524d1631c6e7f1a8ef3cde56850da93a5b8e34f2f4debe7068f608f"
+    },
+    {
+      "file": "zips/land-values-2007-08-03.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/h415pd129/gx41mm69n/AgriLandVa-08-03-2007.zip",
+      "bytes": 20802,
+      "sha256": "2006d4a2962267b6b977dabeef5b3673f53a4155a5c3446da1345049899e5b66"
+    },
+    {
+      "file": "zips/land-values-2008-08-04.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/bg257h87c/jh343w213/AgriLandVa-08-04-2008.zip",
+      "bytes": 20652,
+      "sha256": "affa5764191572ad7c397391b684ea68d485b00082f14b1da9536aeee0d12171"
+    },
+    {
+      "file": "zips/land-values-2009-08-04.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/p5547v331/qn59q659b/AgriLandVa-08-04-2009.zip",
+      "bytes": 24804,
+      "sha256": "1a506f73b4bede126f3fb887a693a2da0f1f56876b3d1bb7dfe61a6ec9e59086"
+    },
+    {
+      "file": "zips/land-values-2010-08-04.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/td96k499t/6395w941m/AgriLandVa-08-04-2010.zip",
+      "bytes": 24875,
+      "sha256": "60b8ca3aa0aa7969cae1e500bab9bebfc3bfa4151bda704eefda172a68d2ce9f"
+    },
+    {
+      "file": "zips/land-values-2011-08-04.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/ks65hf81z/ws859j42c/AgriLandVa-08-04-2011.zip",
+      "bytes": 19421,
+      "sha256": "ab601f953e4060f6f856c2e4163853ab2d0df31af2c5d43a23ad30a32c79950b"
+    },
+    {
+      "file": "zips/land-values-2012-08-03.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/ff365783j/xg94hs06c/AgriLandVa-08-03-2012.zip",
+      "bytes": 19368,
+      "sha256": "90e147be82d4705da883330265d6f8d4b149fbe3bca6fd0a0dceffa8e3994996"
+    },
+    {
+      "file": "zips/land-values-2013-08-02.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/n870zt28d/bk128d57w/AgriLandVa-08-02-2013.zip",
+      "bytes": 19154,
+      "sha256": "83328fdf3f57e40daa4403625614582f26dd86b6730c101fc650b8062b576011"
+    },
+    {
+      "file": "zips/land-values-2014-06-19.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/5d86p271g/9019s5247/AgriLandVa-06-19-2014.zip",
+      "bytes": 17414,
+      "sha256": "170282c6c27d07e747066ed5ab1d595f68afc84c92001d47238f803f7f8d5c16"
+    },
+    {
+      "file": "zips/land-values-2014-08-01.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/tm70mx87b/j67316685/AgriLandVa-08-01-2014.zip",
+      "bytes": 19539,
+      "sha256": "93580aefe178fcb8abf78baafe870e484e8682089b682361083a9ce4d9fb317f"
+    },
+    {
+      "file": "zips/land-values-2015-08-05.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/x059cb17t/7m01bp196/AgriLandVa-08-05-2015.zip",
+      "bytes": 19445,
+      "sha256": "cde73a88ce7576d2e5db2a195bd023d0cdc28687fa5d25afaf315413c72209bb"
+    },
+    {
+      "file": "zips/land-values-2016-08-05.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/w6634626d/cn69m653x/AgriLandVa-08-05-2016.zip",
+      "bytes": 19383,
+      "sha256": "4db071b4ed5b76ae6f71a30c965619630547fb199f9be95d18f5596abe618ea1"
+    },
+    {
+      "file": "zips/land-values-2017-08-03.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/vx021h90f/9880vt65s/AgriLandVa-08-03-2017.zip",
+      "bytes": 19055,
+      "sha256": "6588f0a32211cef0d50673d8ce9cb7d4dae3c655ce2d778c04eebb89ed23a392"
+    },
+    {
+      "file": "zips/land-values-2018-08-02.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/qb98mj07s/7s75dg02r/AgriLandVa-08-02-2018.zip",
+      "bytes": 18795,
+      "sha256": "c02404bfc72c4a6e35e438ff1f1891a3a682d0c3bc3e0d0a235a67945b12bd2f"
+    },
+    {
+      "file": "zips/land-values-2019-08-06.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/g732dn07g/rf55zk83z/land0819.zip",
+      "bytes": 19472,
+      "sha256": "cde2657c295550f4ac5781af334f0bdc983a6b4fcba31f39f37f8f8252699578"
+    },
+    {
+      "file": "zips/land-values-2020-08-06.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/js957404w/hq37w990r/land0820.zip",
+      "bytes": 19275,
+      "sha256": "c96d1268af20b80dee3c3d4b01caf88ef074a79f6dab5b214f021f28599431db"
+    },
+    {
+      "file": "zips/land-values-2021-08-06.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/5m60rq58k/8c97mn12r/land0821.zip",
+      "bytes": 19217,
+      "sha256": "06ceddbed5207cc58d23f78e3376eab3c88a1e33621587df86d6972ddcc4f1e9"
+    },
+    {
+      "file": "zips/land-values-2022-08-05.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/tx31rr837/rn302820v/land0822.zip",
+      "bytes": 19323,
+      "sha256": "3229de9e0ab09133a5fa95795bc8781dfa5c4a566995ef16e6f01ae22c826ddf"
+    },
+    {
+      "file": "zips/land-values-2023-08-04.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/9w033j15z/th83ng300/land0823.zip",
+      "bytes": 19441,
+      "sha256": "4a01f1b46928930b36283cfafa73f260644d159b1d7c94c8682ae2dca91ee829"
+    },
+    {
+      "file": "zips/land-values-2024-08-02.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/vh53zm770/8910mm25p/land0824.zip",
+      "bytes": 19863,
+      "sha256": "8d489f900ee02883ee164e9a71ec30d9a5cfa7d13a381d82de2c94d9118316d3"
+    },
+    {
+      "file": "zips/land-values-2025-08-01.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/pn89d6567/2n49w148w/2227pp20f/land0825.zip",
+      "bytes": 19738,
+      "sha256": "38833b9df48b7182053e3e278b465d43a36b59d0199e8ee7d5dcd969a26e26dc"
+    },
+    {
+      "file": "zips/land-values-2026-07-31.zip",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.zip",
+      "bytes": 19582,
+      "sha256": "619cd5b79d7c9677e6db482364277dd50b2710e5c0b35e381ed377323fc6df2e"
+    }
+  ]
+}

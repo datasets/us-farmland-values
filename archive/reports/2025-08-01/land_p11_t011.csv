@@ -1,0 +1,43 @@
+11,"t","Land Values 2021 Summary: Released August 1, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+11,"t","Cropland Average Value per Acre – Regions, States, and United States: 2021-2025 (continued)"
+11,"h","","","","","","",""
+11,"h","","","","","","","Change"
+11,"h","Region and State","2021","2022","2023","2024","2025","2024-2025"
+11,"h","","","","","","",""
+11,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+11,"d","Southeast",4390,4830,5260,5640,5860,3.9
+11,"d","  Alabama",3650,4040,4160,4440,4550,2.5
+11,"d","  Florida",7570,8340,9290,10170,10550,3.7
+11,"d","  Georgia",3450,3760,4120,4330,4520,4.4
+11,"d","  South Carolina",3050,3370,3600,3800,4000,5.3
+11,"d","",,,,,,
+11,"d","Delta States",3140,3390,3510,3650,3750,2.7
+11,"d","  Arkansas",3080,3330,3460,3600,3720,3.3
+11,"d","  Louisiana",3030,3250,3330,3480,3570,2.6
+11,"d","  Mississippi",3340,3610,3760,3880,3960,2.1
+11,"d","",,,,,,
+11,"d","Southern Plains",1960,2240,2390,2500,2640,5.6
+11,"d","  Oklahoma",1710,1940,2130,2310,2470,6.9
+11,"d","  Texas",2060,2360,2490,2570,2710,5.4
+11,"d","",,,,,,
+11,"d","Mountain",2210,2480,2610,2700,2800,3.7
+11,"d","  Arizona 1/",7600,7900,8000,"(D)",8150,"(X)"
+11,"d","  Colorado",2370,2670,2870,2810,2880,2.5
+11,"d","  Idaho",4720,5330,5650,5820,6050,4.0
+11,"d","  Montana",1110,1250,1290,1280,1320,3.1
+11,"d","  Nevada 1/","(D)","(D)","(D)","(D)",3030,"(X)"
+11,"d","  New Mexico 1/",1760,1930,1990,2000,2020,1.0
+11,"d","  Utah 1/",4290,4680,4870,5280,5790,9.7
+11,"d","  Wyoming",1700,1850,1940,1960,2000,2.0
+11,"d","",,,,,,
+11,"d","Pacific",8090,9060,9540,9520,9830,3.3
+11,"d","  California",14370,16170,16820,17330,17940,3.5
+11,"d","  Oregon",3500,3940,4090,4350,4440,2.1
+11,"d","  Washington",2860,3180,3300,3410,3480,2.1
+11,"d","",,,,,,
+11,"d","United States 2/",4350,4940,5320,5570,5830,4.7
+11,"c",""
+11,"f","(D)  Withheld to avoid disclosing data for individual operations."
+11,"f","(X)  Not applicable."
+11,"f","1/ Excludes American Indian Reservation land."
+11,"f","2/ Excludes Alaska and Hawaii."

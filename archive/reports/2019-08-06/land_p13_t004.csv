@@ -1,0 +1,56 @@
+4,"t","Land Values 2019 Summary: Released August 6, 2019, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+4,"t","Irrigated and Non-Irrigated Cropland Average Value per Acre – States: 2015-2019  (continued)"
+4,"t","[Only states with significant irrigated acreage appear in this table]"
+4,"h","","","","","","",""
+4,"h","Region, State,","","","","","","Change"
+4,"h","and Land type","2015","2016","2017","2018","2019","2018-2019"
+4,"h","","","","","","",""
+4,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+4,"d","Mountain",,,,,,
+4,"d","  Arizona, all cropland 1/",7970,7800,7720,7610,7600,-0.1
+4,"d","     Irrigated",7970,7800,7720,7610,7600,-0.1
+4,"d","",,,,,,
+4,"d","  Colorado, all cropland",1990,2020,2070,2100,2160,2.9
+4,"d","     Irrigated",4840,4860,4950,5050,5100,1.0
+4,"d","     Non-irrigated",1280,1320,1360,1370,1370,-
+4,"d","",,,,,,
+4,"d","  Idaho, all cropland",3280,3420,3570,3740,3930,5.1
+4,"d","     Irrigated",4950,5180,5410,5690,6020,5.8
+4,"d","     Non-irrigated",1430,1470,1530,1590,1650,3.8
+4,"d","",,,,,,
+4,"d","  Montana, all cropland",995,1010,1010,1020,1040,2.0
+4,"d","     Irrigated",2950,2970,2970,2990,3010,0.7
+4,"d","     Non-irrigated",808,818,827,836,835,-0.1
+4,"d","",,,,,,
+4,"d","  Nevada, all cropland 1/",2550,"(D)","(D)","(D)","(D)","(X)"
+4,"d","     Irrigated",2550,"(D)","(D)","(D)","(D)","(X)"
+4,"d","",,,,,,
+4,"d","  New Mexico, all cropland 1/",1480,1500,1560,1580,1550,-1.9
+4,"d","     Irrigated",4020,4080,4140,4190,4190,-
+4,"d","     Non-irrigated",400,405,463,469,475,1.3
+4,"d","",,,,,,
+4,"d","  Utah, all cropland 1/",3430,3530,3690,3830,3970,3.7
+4,"d","     Irrigated",5510,5660,5930,6160,6360,3.2
+4,"d","     Non-irrigated",1180,1240,1270,1320,1400,6.1
+4,"d","",,,,,,
+4,"d","  Wyoming, all cropland",1420,1450,1460,1490,1520,2.0
+4,"d","     Irrigated",2280,2330,2340,2390,2430,1.7
+4,"d","     Non-irrigated",800,816,820,836,840,0.5
+4,"d","",,,,,,
+4,"d","Pacific",,,,,,
+4,"d","  California, all cropland",10850,11160,11630,12170,12830,5.4
+4,"d","     Irrigated",12900,13200,13700,14300,15100,5.6
+4,"d","     Non-irrigated",4060,4400,4740,5090,5400,6.1
+4,"d","",,,,,,
+4,"d","  Oregon, all cropland",2630,2780,2920,3000,3080,2.7
+4,"d","     Irrigated",4400,4730,4950,5180,5290,2.1
+4,"d","     Non-irrigated",1970,2060,2170,2200,2220,0.9
+4,"d","",,,,,,
+4,"d","  Washington, all cropland",2530,2590,2660,2630,2630,-
+4,"d","     Irrigated",7530,7760,8000,7930,7690,-3.0
+4,"d","     Non-irrigated",1230,1250,1270,1260,1260,-
+4,"c",""
+4,"f","-  Represents zero."
+4,"f","(D)  Withheld to avoid disclosing data for individual operations."
+4,"f","(X)  Not applicable."
+4,"f","1/ Excludes American Indian Reservation land."

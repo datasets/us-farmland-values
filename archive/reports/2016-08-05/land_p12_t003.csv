@@ -1,0 +1,58 @@
+3,"t","Land Values 2016 Summary: Released August 5, 2016, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+3,"t","Irrigated and Non-Irrigated Cropland, Average Value per Acre – State: 2012-2016"
+3,"t","[Only States with significant irrigated acreage appear in this table]"
+3,"h","","","","","","",""
+3,"h","Region, State,","","","","","","Change"
+3,"h","and land type","2012","2013","2014","2015","2016","2015-2016"
+3,"h","","","","","","",""
+3,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+3,"d","Corn Belt",,,,,,
+3,"d","  Missouri, all cropland",3120,3500,3810,3810,3770,-1.0
+3,"d","     Irrigated",3640,4140,4750,5130,5100,-0.6
+3,"d","     Non-irrigated",3080,3450,3730,3700,3660,-1.1
+3,"d","",,,,,,
+3,"d","Northern Plains",,,,,,
+3,"d","  Kansas, all cropland",1650,1930,2260,2210,2050,-7.2
+3,"d","     Irrigated",2250,2760,3280,3270,3000,-8.3
+3,"d","     Non-irrigated",1590,1840,2150,2090,1940,-7.2
+3,"d","",,,,,,
+3,"d","  Nebraska, all cropland",4190,4860,5180,5070,4850,-4.3
+3,"d","     Irrigated",5610,6700,7100,6870,6560,-4.5
+3,"d","     Non-irrigated",3270,3730,4000,3970,3800,-4.3
+3,"d","",,,,,,
+3,"d","  South Dakota, all cropland",2200,2840,3430,3730,3520,-5.6
+3,"d","     Irrigated","(D)","(D)","(D)","(D)","(D)","(X)"
+3,"d","     Non-irrigated",2190,2820,3400,3700,3500,-5.4
+3,"d","",,,,,,
+3,"d","Southeast",,,,,,
+3,"d","  Florida, all cropland",6420,6450,6500,6560,6730,2.6
+3,"d","     Irrigated",7180,7280,7430,7570,7600,0.4
+3,"d","     Non-irrigated",5720,5660,5630,5610,5900,5.2
+3,"d","",,,,,,
+3,"d","  Georgia, all cropland",3130,3080,3080,3160,3410,7.9
+3,"d","     Irrigated",2980,3120,3430,3600,4000,11.1
+3,"d","     Non-irrigated",3170,3070,2950,3000,3200,6.7
+3,"d","",,,,,,
+3,"d","Delta",,,,,,
+3,"d","  Arkansas, all cropland",2180,2380,2540,2630,2710,3.0
+3,"d","     Irrigated",2530,2790,3000,3100,3200,3.2
+3,"d","     Non-irrigated",1790,1760,1840,1900,1950,2.6
+3,"d","",,,,,,
+3,"d","  Louisiana, all cropland",2120,2260,2380,2500,2620,4.8
+3,"d","     Irrigated",2000,2150,2270,2400,2550,6.3
+3,"d","     Non-irrigated",2150,2300,2420,2530,2650,4.7
+3,"d","",,,,,,
+3,"d","  Mississippi, all cropland",2180,2470,2570,2620,2680,2.3
+3,"d","     Irrigated",2440,2760,2930,3030,3150,4.0
+3,"d","     Non-irrigated",2090,2330,2390,2420,2460,1.7
+3,"d","",,,,,,
+3,"d","Southern Plains",,,,,,
+3,"d","  Oklahoma, all cropland",1280,1390,1500,1590,1640,3.1
+3,"d","     Irrigated","(D)","(D)","(D)","(D)","(D)","(X)"
+3,"d","     Non-irrigated",1270,1370,1480,1580,1620,2.5
+3,"d","",,,,,,
+3,"d","  Texas, all cropland",1590,1520,1680,1840,1890,2.7
+3,"d","     Irrigated",1660,1700,1880,2050,2050,-
+3,"d","     Non-irrigated",1580,1490,1650,1800,1860,3.3
+3,"c",""
+3,"c","See footnote(s) at end of table.","--continued"

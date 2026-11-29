@@ -1,0 +1,42 @@
+13,"t","Agricultural Land Values Final Estimates 2009-2013: Released June 19, 2014, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+13,"t","Cropland Average Value per Acre – Regions and States: 2009-2013 (continued)"
+13,"h","","","","","",""
+13,"h","Region and State","2009","2010","2011","2012","2013"
+13,"h","","","","","",""
+13,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)"
+13,"d","Southeast",4010,3800,3810,3710,3690
+13,"d","  Alabama",2620,2630,2680,2750,2750
+13,"d","  Florida",6610,6550,6580,6420,6450
+13,"d","  Georgia",3980,3390,3360,3130,3080
+13,"d","  South Carolina",2530,2560,2590,2620,2440
+13,"d","",,,,,
+13,"d","Delta States",1810,1890,2020,2160,2380
+13,"d","  Arkansas",1830,1910,1990,2180,2380
+13,"d","  Louisiana",1740,1800,1970,2120,2260
+13,"d","  Mississippi",1830,1950,2100,2180,2470
+13,"d","",,,,,
+13,"d","Southern Plains",1370,1400,1450,1500,1480
+13,"d","  Oklahoma",1120,1130,1130,1280,1390
+13,"d","  Texas",1460,1510,1580,1590,1520
+13,"d","",,,,,
+13,"d","Mountain",1600,1520,1540,1600,1780
+13,"d","  Arizona 2/",9830,7750,7610,7960,8290
+13,"d","  Colorado",1300,1290,1340,1450,1770
+13,"d","  Idaho",2610,2480,2470,2580,2850
+13,"d","  Montana",788,779,806,852,890
+13,"d","  Nevada 2/",2690,"(D)","(D)","(D)","(D)"
+13,"d","  New Mexico 2/",1780,1750,1740,1550,1450
+13,"d","  Utah 2/",2810,2720,2690,2690,3230
+13,"d","  Wyoming",1200,1230,1320,1360,1360
+13,"d","",,,,,
+13,"d","Pacific",5160,4980,5070,5310,5690
+13,"d","  California",9390,8960,9130,9400,9860
+13,"d","  Oregon",2300,2210,2180,2340,2400
+13,"d","  Washington",1780,1870,1930,2190,2420
+13,"d","",,,,,
+13,"d","48 States 3/",2640,2700,2980,3350,3810
+13,"c",""
+13,"f","(D)  Withheld to avoid disclosing data for individual operations."
+13,"f","1/ Includes: Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, and Vermont."
+13,"f","2/ Excludes American Indian Reservation Land."
+13,"f","3/ Excludes Alaska and Hawaii."

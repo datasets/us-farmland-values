@@ -1,0 +1,44 @@
+10,"t","Land Values 2021 Summary: Released August 2, 2024, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+10,"t","Farm Real Estate Average Value per Acre – Regions, States, and United States: 2020-2024 (continued)"
+10,"h","","","","","","",""
+10,"h","","","","","","","Change"
+10,"h","Region and State","2020","2021","2022","2023","2024","2023-2024"
+10,"h","","","","","","",""
+10,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+10,"d","Southeast",4180,4340,4720,5020,5490,9.4
+10,"d","  Alabama",3210,3290,3520,3660,4000,9.3
+10,"d","  Florida",6040,6240,6920,7320,8300,13.4
+10,"d","  Georgia",3470,3630,3900,4270,4500,5.4
+10,"d","  South Carolina",3620,3790,4070,4360,4500,3.2
+10,"d","",,,,,,
+10,"d","Delta States",3230,3320,3540,3660,3810,4.1
+10,"d","  Arkansas",3470,3570,3800,3920,4110,4.8
+10,"d","  Louisiana",3200,3270,3490,3600,3720,3.3
+10,"d","  Mississippi",2930,3030,3240,3370,3490,3.6
+10,"d","",,,,,,
+10,"d","Southern Plains",2020,2160,2360,2530,2720,7.5
+10,"d","  Oklahoma",1810,1900,2070,2210,2400,8.6
+10,"d","  Texas",2080,2230,2440,2610,2800,7.3
+10,"d","",,,,,,
+10,"d","Mountain",1270,1330,1470,1550,1600,3.2
+10,"d","  Arizona 1/",3690,3660,3860,3780,4000,5.8
+10,"d","  Colorado",1650,1700,1910,2150,2200,2.3
+10,"d","  Idaho",3230,3550,3990,4190,4390,4.8
+10,"d","  Montana",951,985,1110,1180,1200,1.7
+10,"d","  Nevada 1/",1020,1050,1110,1120,1150,2.7
+10,"d","  New Mexico 1/",597,635,658,671,700,4.3
+10,"d","  Utah 1/",2480,2680,2890,3040,3300,8.6
+10,"d","  Wyoming",779,836,917,968,975,0.7
+10,"d","",,,,,,
+10,"d","Pacific",6080,6710,7440,7850,8040,2.4
+10,"d","  California",10200,11300,12600,13100,13400,2.3
+10,"d","  Oregon",2630,2950,3280,3500,3720,6.3
+10,"d","  Washington",2900,3070,3350,3510,3620,3.1
+10,"d","",,,,,,
+10,"d","United States 2/",3130,3330,3720,3970,4170,5.0
+10,"c",""
+10,"f","-  Represents zero."
+10,"f","(D)  Withheld to avoid disclosing data for individual operations."
+10,"f","(X)  Not applicable."
+10,"f","1/ Excludes American Indian Reservation land."
+10,"f","2/ Excludes Alaska and Hawaii."

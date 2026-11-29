@@ -1,0 +1,462 @@
+1,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+1,"t","Farm Real Estate Average Value per Acre – Regions, States, and United States: 2018-2022"
+1,"h","","","","","","",""
+1,"h","","","","","","","Change"
+1,"h","Region and State","2018","2019","2020","2021","2022","2021-2022"
+1,"h","","","","","","",""
+1,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+1,"d","Northeast",5550,5690,5710,6000,6490,8.2
+1,"d","  Connecticut",12300,12200,12000,12500,13700,9.6
+1,"d","  Delaware",8410,8950,8950,9300,9800,5.4
+1,"d","  Maine",2370,2410,2490,2600,2860,10.0
+1,"d","  Maryland",7860,8060,8080,8670,9700,11.9
+1,"d","  Massachusetts",10900,11100,11300,13700,15200,10.9
+1,"d","  New Hampshire",4900,4980,5000,5050,5350,5.9
+1,"d","  New Jersey",13500,13500,13600,14400,15400,6.9
+1,"d","  New York",3230,3250,3150,3270,3450,5.5
+1,"d","  Pennsylvania",6250,6470,6600,6800,7350,8.1
+1,"d","  Rhode Island",15200,15600,16000,16400,17500,6.7
+1,"d","  Vermont",3540,3630,3550,3900,4200,7.7
+1,"d","",,,,,,
+1,"d","Lake States",4890,4900,4860,5240,5960,13.7
+1,"d","  Michigan",4960,4960,4950,5300,5850,10.4
+1,"d","  Minnesota",4850,4840,4840,5240,6150,17.4
+1,"d","  Wisconsin",4900,4950,4850,5190,5700,9.8
+1,"d","",,,,,,
+1,"d","Corn Belt",6110,6100,6110,6580,7560,14.9
+1,"d","  Illinois",7280,7280,7400,7900,8900,12.7
+1,"d","  Indiana",6580,6580,6600,7100,8000,12.7
+1,"d","  Iowa",7270,7190,7070,7740,9400,21.4
+1,"d","  Missouri",3380,3400,3400,3700,4150,12.2
+1,"d","  Ohio",6200,6290,6350,6600,7200,9.1
+1,"d","",,,,,,
+1,"d","Northern Plains",2110,2170,2120,2320,2780,19.8
+1,"d","  Kansas",1850,1960,1900,2100,2630,25.2
+1,"d","  Nebraska",2750,2850,2790,3100,3750,21.0
+1,"d","  North Dakota",1710,1740,1720,1820,2050,12.6
+1,"d","  South Dakota",2070,2070,2010,2190,2600,18.7
+1,"d","",,,,,,
+1,"d","Appalachian",4030,4080,4140,4240,4620,9.0
+1,"d","  Kentucky",3770,3820,3920,4000,4350,8.8
+1,"d","  North Carolina",4640,4680,4670,4750,5150,8.4
+1,"d","  Tennessee",3920,3990,4100,4260,4700,10.3
+1,"d","  Virginia",4620,4650,4620,4700,5100,8.5
+1,"d","  West Virginia",2650,2680,2700,2770,3000,8.3
+1,"c",""
+1,"c","See footnote(s) at end of table.","--continued"
+10,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+10,"t","Farm Real Estate Average Value per Acre – Regions, States, and United States: 2018-2022 (continued)"
+10,"h","","","","","","",""
+10,"h","","","","","","","Change"
+10,"h","Region and State","2018","2019","2020","2021","2022","2021-2022"
+10,"h","","","","","","",""
+10,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+10,"d","Southeast",4050,4090,4120,4230,4580,8.3
+10,"d","  Alabama",2980,3100,3150,3200,3400,6.3
+10,"d","  Florida",5900,5950,5900,6020,6600,9.6
+10,"d","  Georgia",3510,3470,3500,3670,3960,7.9
+10,"d","  South Carolina",3310,3400,3500,3600,3800,5.6
+10,"d","",,,,,,
+10,"d","Delta States",3000,3100,3130,3180,3340,5.0
+10,"d","  Arkansas",3160,3320,3350,3390,3550,4.7
+10,"d","  Louisiana",3040,3120,3160,3220,3410,5.9
+10,"d","  Mississippi",2740,2800,2820,2860,3000,4.9
+10,"d","",,,,,,
+10,"d","Southern Plains",2000,2070,2110,2300,2560,11.3
+10,"d","  Oklahoma",1800,1870,1890,2020,2250,11.4
+10,"d","  Texas",2050,2120,2170,2380,2650,11.3
+10,"d","",,,,,,
+10,"d","Mountain",1200,1220,1240,1280,1390,8.6
+10,"d","  Arizona 1/",3780,3800,3850,3900,4200,7.7
+10,"d","  Colorado",1560,1570,1590,1610,1770,9.9
+10,"d","  Idaho",2870,3000,3110,3350,3700,10.4
+10,"d","  Montana",916,915,915,930,1030,10.8
+10,"d","  Nevada 1/",1020,1020,1000,1010,1060,5.0
+10,"d","  New Mexico 1/",565,570,575,600,610,1.7
+10,"d","  Utah 1/",2310,2420,2450,2620,2810,7.3
+10,"d","  Wyoming",726,740,750,790,850,7.6
+10,"d","",,,,,,
+10,"d","Pacific",5610,5900,5910,6420,7040,9.7
+10,"d","  California",9350,10000,10000,10900,12000,10.1
+10,"d","  Oregon",2430,2500,2530,2790,3040,9.0
+10,"d","  Washington",2840,2820,2760,2900,3100,6.9
+10,"d","",,,,,,
+10,"d","United States 2/",3100,3160,3160,3380,3800,12.4
+10,"c",""
+10,"f","1/ Excludes American Indian Reservation land."
+10,"f","2/ Excludes Alaska and Hawaii."
+2,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+2,"t","Cropland Average Value per Acre – Regions, States, and United States: 2018-2022"
+2,"h","","","","","","",""
+2,"h","","","","","","","Change"
+2,"h","Region and State","2018","2019","2020","2021","2022","2021-2022"
+2,"h","","","","","","",""
+2,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+2,"d","Northeast",5940,6040,6070,6490,7060,8.8
+2,"d","  Delaware",8120,8600,8600,8600,9200,7.0
+2,"d","  Maryland",7280,7370,7380,7960,8750,9.9
+2,"d","  New Jersey",13700,13700,13800,14800,15900,7.4
+2,"d","  New York",2800,2810,2800,2910,3150,8.2
+2,"d","  Pennsylvania",6890,7030,7100,7600,8300,9.2
+2,"d","  Other States 1/",7650,7900,7900,8770,9530,8.7
+2,"d","",,,,,,
+2,"d","Lake States",4810,4760,4730,5160,5970,15.7
+2,"d","  Michigan",4510,4500,4480,4700,5300,12.8
+2,"d","  Minnesota",4950,4810,4800,5270,6200,17.6
+2,"d","  Wisconsin",4740,4850,4770,5280,6000,13.6
+2,"d","",,,,,,
+2,"d","Corn Belt",6370,6360,6350,6880,7930,15.3
+2,"d","  Illinois",7280,7300,7300,7900,8950,13.3
+2,"d","  Indiana",6210,6210,6210,6800,7750,14.0
+2,"d","  Iowa",7290,7260,7170,7810,9350,19.7
+2,"d","  Missouri",3490,3490,3530,3810,4320,13.4
+2,"d","  Ohio",6320,6400,6460,6800,7550,11.0
+2,"d","",,,,,,
+2,"d","Northern Plains",2740,2790,2740,3070,3680,19.9
+2,"d","  Kansas",2060,2160,2080,2370,2950,24.5
+2,"d","  Nebraska",4380,4390,4360,4960,6000,21.0
+2,"d","  North Dakota",1870,1920,1930,2060,2350,14.1
+2,"d","  South Dakota",3120,3130,3030,3390,4030,18.9
+2,"d","",,,,,,
+2,"d","Appalachian",4140,4190,4240,4350,4790,10.1
+2,"d","  Kentucky",4250,4300,4400,4510,5000,10.9
+2,"d","  North Carolina",4130,4180,4180,4290,4700,9.6
+2,"d","  Tennessee",3830,3910,3990,4130,4550,10.2
+2,"d","  Virginia",4760,4720,4680,4790,5250,9.6
+2,"d","  West Virginia",3250,3280,3270,3330,3600,8.1
+2,"c",""
+2,"c","See footnote(s) at end of table.","--continued"
+11,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+11,"t","Cropland Average Value per Acre – Regions, States, and United States: 2018-2022 (continued)"
+11,"h","","","","","","",""
+11,"h","","","","","","","Change"
+11,"h","Region and State","2018","2019","2020","2021","2022","2021-2022"
+11,"h","","","","","","",""
+11,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+11,"d","Southeast",4160,4120,4180,4290,4690,9.3
+11,"d","  Alabama",3300,3430,3500,3550,3900,9.9
+11,"d","  Florida",7040,7190,7190,7300,7960,9.0
+11,"d","  Georgia",3430,3210,3320,3480,3820,9.8
+11,"d","  South Carolina",2790,2830,2830,2900,3150,8.6
+11,"d","",,,,,,
+11,"d","Delta States",2840,2920,2960,3010,3190,6.0
+11,"d","  Arkansas",2780,2850,2880,2930,3110,6.1
+11,"d","  Louisiana",2790,2880,2930,2980,3180,6.7
+11,"d","  Mississippi",3000,3080,3100,3150,3340,6.0
+11,"d","",,,,,,
+11,"d","Southern Plains",1820,1860,1930,2050,2310,12.7
+11,"d","  Oklahoma",1630,1670,1690,1810,2030,12.2
+11,"d","  Texas",1890,1930,2030,2150,2420,12.6
+11,"d","",,,,,,
+11,"d","Mountain",1910,1980,2010,2100,2320,10.5
+11,"d","  Arizona 2/",7610,7600,7650,7700,8350,8.4
+11,"d","  Colorado",2100,2160,2200,2240,2480,10.7
+11,"d","  Idaho",3740,3930,4070,4450,4950,11.2
+11,"d","  Montana",1020,1040,1030,1050,1160,10.5
+11,"d","  Nevada 2/","(D)","(D)","(D)","(D)","(D)","(X)"
+11,"d","  New Mexico 2/",1580,1550,1600,1660,1790,7.8
+11,"d","  Utah 2/",3830,3970,4040,4190,4550,8.6
+11,"d","  Wyoming",1490,1520,1540,1600,1720,7.5
+11,"d","",,,,,,
+11,"d","Pacific",6830,7190,7240,7740,8580,10.9
+11,"d","  California",12170,12830,12900,13860,15410,11.2
+11,"d","  Oregon",3000,3080,3120,3310,3650,10.3
+11,"d","  Washington",2630,2630,2610,2700,2940,8.9
+11,"d","",,,,,,
+11,"d","United States 3/",4050,4100,4100,4420,5050,14.3
+11,"c",""
+11,"f","(D)  Withheld to avoid disclosing data for individual operations."
+11,"f","(X)  Not applicable."
+11,"f","1/ Includes: Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, and Vermont."
+11,"f","2/ Excludes American Indian Reservation land."
+11,"f","3/ Excludes Alaska and Hawaii."
+3,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+3,"t","Irrigated and Non-Irrigated Cropland Average Value per Acre – States: 2018-2022"
+3,"t","[Only states with significant irrigated acreage appear in this table]"
+3,"h","","","","","","",""
+3,"h","Region, State,","","","","","","Change"
+3,"h","and Land type","2018","2019","2020","2021","2022","2021-2022"
+3,"h","","","","","","",""
+3,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+3,"d","Corn Belt",,,,,,
+3,"d","  Missouri, all cropland",3490,3490,3530,3810,4320,13.4
+3,"d","     Irrigated",4770,4770,4700,4800,5400,12.5
+3,"d","     Non-irrigated",3380,3350,3400,3700,4200,13.5
+3,"d","",,,,,,
+3,"d","Northern Plains",,,,,,
+3,"d","  Kansas, all cropland",2060,2160,2080,2370,2950,24.5
+3,"d","     Irrigated",2980,3320,3270,3700,4000,8.1
+3,"d","     Non-irrigated",1960,2050,1970,2250,2850,26.7
+3,"d","",,,,,,
+3,"d","  Nebraska, all cropland",4380,4390,4360,4960,6000,21.0
+3,"d","     Irrigated",5930,5850,5820,6530,7950,21.7
+3,"d","     Non-irrigated",3430,3490,3460,3990,4800,20.3
+3,"d","",,,,,,
+3,"d","  South Dakota, all cropland",3120,3130,3030,3390,4030,18.9
+3,"d","     Irrigated","(D)","(D)","(D)","(D)","(D)","(X)"
+3,"d","     Non-irrigated",3100,3100,3000,3360,4000,19.0
+3,"d","",,,,,,
+3,"d","Southeast",,,,,,
+3,"d","  Florida, all cropland",7040,7190,7190,7300,7960,9.0
+3,"d","     Irrigated",7980,8160,8150,8350,9100,9.0
+3,"d","     Non-irrigated",6160,6280,6300,6320,6900,9.2
+3,"d","",,,,,,
+3,"d","  Georgia, all cropland",3430,3210,3320,3480,3820,9.8
+3,"d","     Irrigated",4560,4030,4100,4350,4600,5.7
+3,"d","     Non-irrigated",3020,2870,3000,3130,3500,11.8
+3,"d","",,,,,,
+3,"d","Delta States",,,,,,
+3,"d","  Arkansas, all cropland",2780,2850,2880,2930,3110,6.1
+3,"d","     Irrigated",3290,3340,3360,3420,3600,5.3
+3,"d","     Non-irrigated",1990,2060,2100,2130,2320,8.9
+3,"d","",,,,,,
+3,"d","  Louisiana, all cropland",2790,2880,2930,2980,3180,6.7
+3,"d","     Irrigated",2750,2820,2840,2880,3090,7.3
+3,"d","     Non-irrigated",2810,2900,2960,3020,3210,6.3
+3,"d","",,,,,,
+3,"d","  Mississippi, all cropland",3000,3080,3100,3150,3340,6.0
+3,"d","     Irrigated",3580,3620,3650,3700,3900,5.4
+3,"d","     Non-irrigated",2720,2770,2780,2830,3020,6.7
+3,"d","",,,,,,
+3,"d","Southern Plains",,,,,,
+3,"d","  Oklahoma, all cropland",1630,1670,1690,1810,2030,12.2
+3,"d","     Irrigated","(D)","(D)","(D)","(D)","(D)","(X)"
+3,"d","     Non-irrigated",1610,1650,1670,1790,2020,12.8
+3,"d","",,,,,,
+3,"d","  Texas, all cropland",1890,1930,2030,2150,2420,12.6
+3,"d","     Irrigated",2160,2230,2360,2540,2850,12.2
+3,"d","     Non-irrigated",1840,1880,1980,2090,2350,12.4
+3,"c",""
+3,"c","See footnote(s) at end of table.","--continued"
+4,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+4,"t","Irrigated and Non-Irrigated Cropland Average Value per Acre – States: 2018-2022 (continued)"
+4,"t","[Only states with significant irrigated acreage appear in this table]"
+4,"h","","","","","","",""
+4,"h","Region, State,","","","","","","Change"
+4,"h","and Land type","2018","2019","2020","2021","2022","2021-2022"
+4,"h","","","","","","",""
+4,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+4,"d","Mountain",,,,,,
+4,"d","  Arizona, all cropland 1/",7610,7600,7650,7700,8350,8.4
+4,"d","     Irrigated",7610,7600,7650,7700,8350,8.4
+4,"d","",,,,,,
+4,"d","  Colorado, all cropland",2100,2160,2200,2240,2480,10.7
+4,"d","     Irrigated",5050,5100,5300,5400,5750,6.5
+4,"d","     Non-irrigated",1370,1370,1370,1400,1600,14.3
+4,"d","",,,,,,
+4,"d","  Idaho, all cropland",3740,3930,4070,4450,4950,11.2
+4,"d","     Irrigated",5690,6020,6210,6800,7550,11.0
+4,"d","     Non-irrigated",1590,1650,1720,1890,2100,11.1
+4,"d","",,,,,,
+4,"d","  Montana, all cropland",1020,1040,1030,1050,1160,10.5
+4,"d","     Irrigated",2990,3010,3000,3050,3500,14.8
+4,"d","     Non-irrigated",836,835,825,835,910,9.0
+4,"d","",,,,,,
+4,"d","  Nevada, all cropland 1/","(D)","(D)","(D)","(D)","(D)","(X)"
+4,"d","     Irrigated","(D)","(D)","(D)","(D)","(D)","(X)"
+4,"d","",,,,,,
+4,"d","  New Mexico, all cropland 1/",1580,1550,1600,1660,1790,7.8
+4,"d","     Irrigated",4190,4200,4370,4550,4900,7.7
+4,"d","     Non-irrigated",469,475,475,485,520,7.2
+4,"d","",,,,,,
+4,"d","  Utah, all cropland 1/",3830,3970,4040,4190,4550,8.6
+4,"d","     Irrigated",6160,6360,6440,6650,7250,9.0
+4,"d","     Non-irrigated",1320,1400,1470,1550,1650,6.5
+4,"d","",,,,,,
+4,"d","  Wyoming, all cropland",1490,1520,1540,1600,1720,7.5
+4,"d","     Irrigated",2390,2430,2470,2550,2750,7.8
+4,"d","     Non-irrigated",836,840,840,890,940,5.6
+4,"d","",,,,,,
+4,"d","Pacific",,,,,,
+4,"d","  California, all cropland",12170,12830,12900,13860,15410,11.2
+4,"d","     Irrigated",14300,15100,15200,16300,18100,11.0
+4,"d","     Non-irrigated",5090,5400,5400,5900,6600,11.9
+4,"d","",,,,,,
+4,"d","  Oregon, all cropland",3000,3080,3120,3310,3650,10.3
+4,"d","     Irrigated",5180,5290,5430,5800,6350,9.5
+4,"d","     Non-irrigated",2200,2220,2220,2340,2600,11.1
+4,"d","",,,,,,
+4,"d","  Washington, all cropland",2630,2630,2610,2700,2940,8.9
+4,"d","     Irrigated",7930,7690,7650,7800,8400,7.7
+4,"d","     Non-irrigated",1260,1260,1240,1310,1450,10.7
+4,"c",""
+4,"f","(D)  Withheld to avoid disclosing data for individual operations."
+4,"f","(X)  Not applicable."
+4,"f","1/ Excludes American Indian Reservation land."
+5,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+5,"t","Pasture Average Value per Acre – Regions, States, and United States: 2018-2022"
+5,"h","","","","","","",""
+5,"h","","","","","","","Change"
+5,"h","Region and State","2018","2019","2020","2021","2022","2021-2022"
+5,"h","","","","","","",""
+5,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+5,"d","Northeast",3770,3870,3900,4030,4280,6.2
+5,"d","  Maryland","(D)","(D)","(D)","(D)","(D)","(X)"
+5,"d","  New Jersey",13300,13400,13300,13400,14400,7.5
+5,"d","  New York",1560,1530,1540,1580,1620,2.5
+5,"d","  Pennsylvania",3140,3290,3370,3440,3800,10.5
+5,"d","  Other States 1/",6410,6530,6520,6870,7140,3.9
+5,"d","",,,,,,
+5,"d","Lake States",2080,2080,2050,2250,2510,11.6
+5,"d","  Michigan",2600,2590,2600,2740,2900,5.8
+5,"d","  Minnesota",1750,1700,1680,1830,2010,9.8
+5,"d","  Wisconsin",2260,2310,2250,2520,2900,15.1
+5,"d","",,,,,,
+5,"d","Corn Belt",2320,2330,2340,2520,2760,9.5
+5,"d","  Illinois",3200,3170,3200,3400,3700,8.8
+5,"d","  Indiana",2430,2450,2400,2490,2700,8.4
+5,"d","  Iowa",2790,2720,2690,3020,3300,9.3
+5,"d","  Missouri",1920,1980,2000,2160,2400,11.1
+5,"d","  Ohio",3370,3350,3370,3440,3600,4.7
+5,"d","",,,,,,
+5,"d","Northern Plains",1040,1090,1080,1130,1330,17.7
+5,"d","  Kansas",1320,1390,1370,1500,1850,23.3
+5,"d","  Nebraska",975,1050,1040,1080,1240,14.8
+5,"d","  North Dakota",776,820,790,840,930,10.7
+5,"d","  South Dakota",1040,1050,1050,1060,1230,16.0
+5,"d","",,,,,,
+5,"d","Appalachian",3530,3540,3550,3620,3870,6.9
+5,"d","  Kentucky",3000,3030,3050,3080,3250,5.5
+5,"d","  North Carolina",4830,4810,4780,4850,5200,7.2
+5,"d","  Tennessee",3870,3860,3880,4000,4450,11.3
+5,"d","  Virginia",4050,4020,4000,4060,4250,4.7
+5,"d","  West Virginia",2090,2120,2150,2200,2300,4.5
+5,"c",""
+5,"c","See footnote(s) at end of table.","--continued"
+12,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+12,"t","Pasture Average Value per Acre – Regions, States, and United States: 2018-2022 (continued)"
+12,"h","","","","","","",""
+12,"h","","","","","","","Change"
+12,"h","Region and State","2018","2019","2020","2021","2022","2021-2022"
+12,"h","","","","","","",""
+12,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+12,"d","Southeast",4180,4180,4230,4360,4680,7.3
+12,"d","  Alabama",2470,2590,2600,2650,2900,9.4
+12,"d","  Florida",5380,5360,5400,5530,5900,6.7
+12,"d","  Georgia",3660,3730,3820,4060,4400,8.4
+12,"d","  South Carolina",3260,3240,3300,3350,3550,6.0
+12,"d","",,,,,,
+12,"d","Delta States",2550,2620,2650,2700,2870,6.3
+12,"d","  Arkansas",2530,2610,2650,2700,2850,5.6
+12,"d","  Louisiana",2750,2830,2870,2950,3100,5.1
+12,"d","  Mississippi",2410,2430,2450,2480,2700,8.9
+12,"d","",,,,,,
+12,"d","Southern Plains",1540,1620,1640,1760,2000,13.6
+12,"d","  Oklahoma",1380,1460,1480,1600,1800,12.5
+12,"d","  Texas",1570,1660,1680,1800,2050,13.9
+12,"d","",,,,,,
+12,"d","Mountain",667,683,687,717,783,9.2
+12,"d","  Arizona 2/","(D)","(D)","(D)","(D)","(D)","(X)"
+12,"d","  Colorado",835,845,845,875,940,7.4
+12,"d","  Idaho",1490,1560,1610,1700,1970,15.9
+12,"d","  Montana",667,680,680,700,775,10.7
+12,"d","  Nevada 2/","(D)","(D)","(D)","(D)","(D)","(X)"
+12,"d","  New Mexico 2/",394,417,420,440,480,9.1
+12,"d","  Utah 2/",1160,1240,1240,1370,1470,7.3
+12,"d","  Wyoming",561,575,580,610,660,8.2
+12,"d","",,,,,,
+12,"d","Pacific",1680,1750,1750,1820,2060,13.2
+12,"d","  California",2810,3010,3000,3100,3550,14.5
+12,"d","  Oregon",728,750,760,830,900,8.4
+12,"d","  Washington",766,766,740,750,820,9.3
+12,"d","",,,,,,
+12,"d","United States 3/",1370,1400,1400,1480,1650,11.5
+12,"c",""
+12,"f","(D)  Withheld to avoid disclosing data for individual operations."
+12,"f","(X)  Not applicable."
+12,"f","1/ Includes: Connecticut, Delaware, Maine, Maryland (beginning in 2018), Massachusetts, New Hampshire, Rhode Island, and Vermont."
+12,"f","2/ Excludes American Indian Reservation land."
+12,"f","3/ Excludes Alaska and Hawaii."
+9,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+9,"t","Value of Farmland and Buildings – States and United States: 2017-2021"
+9,"t","[Total value of land and buildings is derived by multiplying average value per acre of farm real estate by the land in farms]"
+9,"h","","","","","","",""
+9,"h","","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings"
+9,"h","","","","","","",""
+9,"h","","","","","","","Change"
+9,"h","Region and State","2017","2018","2019","2020","2021","2020-2021"
+9,"h","","","","","","",""
+9,"u","","(million dollars)","(million dollars)","(million dollars)","(million dollars)","(million dollars)","(percent)"
+9,"d","Northeast",,,,,,
+9,"d","  Connecticut",4598,4674,4636,4560,4750,4.2
+9,"d","  Delaware",4373,4457,4744,4744,4929,3.9
+9,"d","  Maine",3081,3081,3133,3237,3380,4.4
+9,"d","  Maryland",15240,15720,16120,16160,17340,7.3
+9,"d","  Massachusetts",5292,5450,5550,5650,6850,21.2
+9,"d","  New Hampshire",2090,2107,2141,2150,2172,1.0
+9,"d","  New Jersey",9782,10125,10125,10200,10800,5.9
+9,"d","  New York",21804,22287,22425,21735,22563,3.8
+9,"d","  Pennsylvania",44019,45625,47231,48180,49640,3.0
+9,"d","  Rhode Island",894,912,936,960,984,2.5
+9,"d","  Vermont",4164,4248,4356,4260,4680,9.9
+9,"d","",,,,,,
+9,"d","Lake States",,,,,,
+9,"d","  Michigan",48412,48608,48608,48510,51410,6.0
+9,"d","  Minnesota",124185,123675,123420,122936,133096,8.3
+9,"d","  Wisconsin",69641,70070,70785,69355,73698,6.3
+9,"d","",,,,,,
+9,"d","Corn Belt",,,,,,
+9,"d","  Illinois",193320,196560,196560,199800,213300,6.8
+9,"d","  Indiana",98700,98700,98042,97680,105080,7.6
+9,"d","  Iowa",224910,222462,220014,216342,236070,9.1
+9,"d","  Missouri",86736,93626,93840,93500,101750,8.8
+9,"d","  Ohio",84140,86180,85544,86360,89100,3.2
+9,"d","",,,,,,
+9,"d","Northern Plains",,,,,,
+9,"d","  Kansas",86562,84730,89572,86830,95970,10.5
+9,"d","  Nebraska",126900,123750,127965,125271,138880,10.9
+9,"d","  North Dakota",68382,67203,68382,67596,71526,5.8
+9,"d","  South Dakota",90720,89424,89424,86832,94608,9.0
+9,"d","",,,,,,
+9,"d","Appalachian",,,,,,
+9,"d","  Kentucky",47840,48633,49278,50568,51600,2.0
+9,"d","  North Carolina",38472,38976,39312,39228,39425,0.5
+9,"d","  Tennessee",41856,42728,43092,44280,45582,2.9
+9,"d","  Virginia",35802,36036,36270,36036,36190,0.4
+9,"d","  West Virginia",9768,9540,9380,9450,9695,2.6
+9,"c",""
+9,"c","See footnote(s) at end of table.","--continued"
+13,"t","Land Values 2022 Summary: Released August 5, 2022, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+13,"t","Value of Farmland and Buildings – States and United States: 2017-2021 (continued)"
+13,"t","[Total value of land and buildings is derived by multiplying average value per acre of farm real estate by the land in farms]"
+13,"h","","","","","","",""
+13,"h","","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings","Total value of land and buildings"
+13,"h","","","","","","",""
+13,"h","","","","","","","Change"
+13,"h","Region and State","2017","2018","2019","2020","2021","2020-2021"
+13,"h","","","","","","",""
+13,"u","","(million dollars)","(million dollars)","(million dollars)","(million dollars)","(million dollars)","(percent)"
+13,"d","Southeast",,,,,,
+13,"d","  Alabama",25026,25330,25730,26145,26240,0.4
+13,"d","  Florida",56842,57230,57715,57230,58394,2.0
+13,"d","  Georgia",35600,35451,35394,35700,37434,4.9
+13,"d","  South Carolina",15228,15888,16320,16800,17280,2.9
+13,"d","",,,,,,
+13,"d","Delta States",,,,,,
+13,"d","  Arkansas",43229,43924,46480,46900,47460,1.2
+13,"d","  Louisiana",23680,24320,24960,25280,25760,1.9
+13,"d","  Mississippi",27664,28496,29120,29328,29744,1.4
+13,"d","",,,,,,
+13,"d","Southern Plains",,,,,,
+13,"d","  Oklahoma",59850,61560,64328,65016,69488,6.9
+13,"d","  Texas",243840,260350,268180,273420,299880,9.7
+13,"d","",,,,,,
+13,"d","Mountain",,,,,,
+13,"d","  Arizona 1/",26058,26493,26608,26895,27183,1.1
+13,"d","  Colorado",48972,49608,49926,50562,51198,1.3
+13,"d","  Idaho",31941,33292,34500,35765,38525,7.7
+13,"d","  Montana",53278,53128,53070,53070,53847,1.5
+13,"d","  Nevada 1/",5722,5722,5722,5616,5669,0.9
+13,"d","  New Mexico 1/",20977,21100,20982,21147,21972,3.9
+13,"d","  Utah 1/",15983,16290,17019,17217,18344,6.5
+13,"d","  Wyoming",20648,21054,21460,21750,22910,5.3
+13,"d","",,,,,,
+13,"d","Pacific",,,,,,
+13,"d","  California",219765,227205,243000,243000,263780,8.6
+13,"d","  Oregon",37760,38880,39500,39974,43803,9.6
+13,"d","  Washington",40572,41748,41172,40296,42050,4.4
+13,"d","",,,,,,
+13,"d","United States 2/",2644318,2686656,2732071,2733521,2916029,6.7
+13,"c",""
+13,"f","1/ Value of all land and buildings adjusted to include American Indian Reservation land value."
+13,"f","2/ Excludes Alaska and Hawaii."

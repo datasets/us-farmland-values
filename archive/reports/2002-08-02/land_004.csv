@@ -1,0 +1,46 @@
+4,"t","Agricultural Land Values: Released August 2, 2002, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+4,"t","Irrigated and Non-Irrigated Cropland:  Average Value per Acre,"
+4,"t","by State, 1998-2002 1/"
+4,"h","","","","","","",""
+4,"h","","","","","","","Change"
+4,"h","State and Land Type","1998","1999","2000","2001","2002","01-02"
+4,"h","","","","","","",""
+4,"u","","Dollars","Dollars","Dollars","Dollars","Dollars","Percent"
+4,"d","  ID All Cropland",1370,1420,1490,1570,1660,5.7
+4,"d","     Irrigated",1760,1820,1900,2020,2150,6.4
+4,"d","     Non-Irrigated",680,730,770,790,790,0.0
+4,"d","",,,,,,
+4,"d","  MT All Cropland",463,461,486,502,510,1.6
+4,"d","     Irrigated",1310,1310,1440,1500,1530,2.0
+4,"d","     Non-Irrigated",343,340,350,360,365,1.4
+4,"d","",,,,,,
+4,"d","  NV All Cropland",1850,1900,1900,2000,2000,0.0
+4,"d","     Irrigated",1850,1900,1900,2000,2000,0.0
+4,"d","",,,,,,
+4,"d","  NM All Cropland",1380,1420,1440,"*1450",1450,0.0
+4,"d","     Irrigated",2490,2550,2600,"*2600",2600,0.0
+4,"d","     Non-Irrigated",255,260,260,"*270",270,0.0
+4,"d","",,,,,,
+4,"d","  UT All Cropland",2390,2610,2740,2960,3140,6.1
+4,"d","     Irrigated",2800,3080,3250,3500,3700,5.7
+4,"d","     Non-Irrigated",730,700,670,750,850,13.3
+4,"d","",,,,,,
+4,"d","  WY All Cropland",777,781,815,866,907,4.7
+4,"d","     Irrigated",940,940,980,1040,1090,4.8
+4,"d","     Non-Irrigated",230,245,260,280,290,3.6
+4,"d","",,,,,,
+4,"d","Pacific:",,,,,,
+4,"d","  CA All Cropland",5260,5700,5960,"*6320",6510,3.0
+4,"d","     Irrigated",5600,6100,6400,"*6800",7000,2.9
+4,"d","     Non-Irrigated",1700,1580,1400,1400,1420,1.4
+4,"d","",,,,,,
+4,"d","  OR All Cropland",1430,1520,1570,1650,1680,1.8
+4,"d","     Irrigated",2000,2100,2150,2300,2350,2.2
+4,"d","     Non-Irrigated",980,1050,1100,1120,1150,2.7
+4,"d","",,,,,,
+4,"d","  WA All Cropland",1430,1410,1340,1310,1290,-1.5
+4,"d","     Irrigated",3400,3600,3500,3400,3300,-2.9
+4,"d","     Non-Irrigated",840,760,700,680,690,1.5
+4,"c",""
+4,"f","*   Revised."
+4,"f","1/  Only States with significant irrigated acreage appear in this table."

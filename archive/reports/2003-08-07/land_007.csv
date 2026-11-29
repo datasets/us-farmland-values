@@ -1,0 +1,44 @@
+7,"t","Agricultural Land Values and Cash Rents: Released August 7, 2003, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, U.S. Department of Agriculture."
+7,"t","Cropland Rented for Cash:  Average Cash Rent per Acre,"
+7,"t","by Region and State, 1999-03  1/ 2/ (continued)"
+7,"h","","","","","",""
+7,"h","Region, State","","","","",""
+7,"h","and Land Type","1999","2000","2001","2002","2003"
+7,"h","","","","","",""
+7,"u","","Dollars","Dollars","Dollars","Dollars","Dollars"
+7,"d","Southern Plains:",25.00,27.00,27.80,"*27.60",28.00
+7,"d","  OK",,,,,
+7,"d","    Non-Irrigated",27.00,26.00,27.00,27.00,27.50
+7,"d","  TX",24.00,27.00,27.00,27.00,27.30
+7,"d","    Irrigated",49.00,53.00,53.00,"*53.00",55.00
+7,"d","    Non-Irrigated",18.00,21.00,21.00,21.00,21.00
+7,"d","",,,,,
+7,"d","Mountain:",63.00,59.00,61.00,"*60.00",60.50
+7,"d","  AZ",,,,,
+7,"d","    Irrigated",140.00,135.00,135.00,135.00,135.00
+7,"d","  CO",58.00,55.00,65.00,"*65.00",60.00
+7,"d","    Irrigated",95.00,90.00,100.00,95.00,93.00
+7,"d","    Non-Irrigated",18.00,18.00,22.00,"*22.50",23.00
+7,"d","  ID",94.00,98.00,95.00,96.00,97.00
+7,"d","    Irrigated",115.00,120.00,115.00,116.00,116.00
+7,"d","    Non-Irrigated",45.00,44.00,48.00,50.00,51.00
+7,"d","  MT",25.00,23.80,24.50,24.00,24.00
+7,"d","    Irrigated",54.00,49.70,46.00,"*47.00",48.00
+7,"d","    Non-Irrigated",18.00,17.30,18.00,18.50,18.50
+7,"d","  UT",,,,,
+7,"d","    Irrigated",57.00,57.00,58.00,"*60.00",61.00
+7,"d","",,,,,
+7,"d","Pacific:",176.00,180.00,185.00,180.00,180.00
+7,"d","  CA",,,,,
+7,"d","    Irrigated",260.00,300.00,310.00,310.00,300.00
+7,"d","  OR",85.00,90.00,90.00,95.00,98.00
+7,"d","    Irrigated",105.00,120.00,110.00,115.00,120.00
+7,"d","    Non-Irrigated",66.00,67.00,70.00,"*67.50",65.00
+7,"d","  WA",,,,,
+7,"d","    Irrigated",153.00,160.00,165.00,"*170.00",175.00
+7,"d","",,,,,
+7,"d","48 States",67.50,70.00,71.00,"*71.60",73.00
+7,"c",""
+7,"f","*   Revised."
+7,"f","1/  Unless otherwise specified as irrigated or non-irrigated, data are for all cropland."
+7,"f","2/  See page 15 for definition of Regions."

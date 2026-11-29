@@ -1,0 +1,42 @@
+10,"t","Land Values 2015 Summary: Released August 5, 2015, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+10,"t","Farm Real Estate, Average Value per Acre – Region, State, and United States: 2011-2015  (continued)"
+10,"h","","","","","","",""
+10,"h","","","","","","","Change"
+10,"h","Region and state","2011","2012","2013","2014","2015","2014-2015"
+10,"h","","","","","","",""
+10,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+10,"d","Southeast",3610,3530,3590,3630,3670,1.1
+10,"d","  Alabama",2340,2390,2500,2600,2630,1.2
+10,"d","  Florida",5130,5160,5200,5250,5400,2.9
+10,"d","  Georgia",3610,3260,3300,3300,3270,-0.9
+10,"d","  South Carolina",2980,3010,2980,3010,3010,-
+10,"d","",,,,,,
+10,"d","Delta",2300,2440,2520,2640,2780,5.3
+10,"d","  Arkansas",2440,2620,2700,2850,3050,7.0
+10,"d","  Louisiana",2200,2400,2550,2670,2800,4.9
+10,"d","  Mississippi",2200,2250,2270,2340,2420,3.4
+10,"d","",,,,,,
+10,"d","Southern Plains",1580,1620,1630,1790,1900,6.1
+10,"d","  Oklahoma",1260,1370,1450,1580,1730,9.5
+10,"d","  Texas",1670,1690,1680,1850,1940,4.9
+10,"d","",,,,,,
+10,"d","Mountain",899,953,1010,1070,1100,2.8
+10,"d","  Arizona 1/",3330,3370,3500,3740,3780,1.1
+10,"d","  Colorado",1100,1170,1280,1350,1440,6.7
+10,"d","  Idaho",2060,2140,2220,2360,2470,4.7
+10,"d","  Montana",710,760,790,860,890,3.5
+10,"d","  Nevada 1/",995,1040,1040,1080,1130,4.6
+10,"d","  New Mexico 1/",470,520,500,520,510,-1.9
+10,"d","  Utah 1/",1800,1800,1900,2030,2050,1.0
+10,"d","  Wyoming",560,590,600,630,660,4.8
+10,"d","",,,,,,
+10,"d","Pacific",4100,4270,4290,4520,4780,5.8
+10,"d","  California",6670,6880,6900,7300,7700,5.5
+10,"d","  Oregon",1900,1960,1970,2050,2120,3.4
+10,"d","  Washington",2060,2260,2300,2500,2700,8.0
+10,"d","",,,,,,
+10,"d","United States 2/",2300,2520,2730,2950,3020,2.4
+10,"c",""
+10,"f","-  Represents zero."
+10,"f","1/ Excludes American Indian Reservation land."
+10,"f","2/ Excludes Alaska and Hawaii."

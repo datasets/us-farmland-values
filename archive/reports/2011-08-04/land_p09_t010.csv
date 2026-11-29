@@ -1,0 +1,43 @@
+10,"t","Land Values 2011 Summary: Released August 4, 2011, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+10,"t","Farm Real Estate, Average Value per Acre – Region, State, and United States: 2007-2011  (continued)"
+10,"h","","","","","","",""
+10,"h","","","","","","","Change"
+10,"h","Region and state 1/","2007","2008","2009","2010","2011","2010-2011"
+10,"h","","","","","","",""
+10,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+10,"d","Southeast",3890,3940,3690,3520,3450,-2.0
+10,"d","  Alabama",2200,2300,2150,2100,2050,-2.4
+10,"d","  Florida",5500,5640,5150,4800,4700,-2.1
+10,"d","  Georgia",4350,4300,4100,3900,3800,-2.6
+10,"d","  South Carolina",2820,2950,2900,2900,2900,-
+10,"d","",,,,,,
+10,"d","Delta",2080,2220,2160,2230,2340,4.9
+10,"d","  Arkansas",2240,2420,2390,2500,2600,4.0
+10,"d","  Louisiana",1950,2050,1970,2050,2200,7.3
+10,"d","  Mississippi",1970,2080,2000,2030,2120,4.4
+10,"d","",,,,,,
+10,"d","Southern Plains",1320,1470,1470,1580,1660,5.1
+10,"d","  Oklahoma",1080,1150,1170,1240,1330,7.3
+10,"d","  Texas",1380,1550,1550,1670,1750,4.8
+10,"d","",,,,,,
+10,"d","Mountain",964,1030,922,913,923,1.1
+10,"d","  Arizona 2/",3200,3500,3500,3500,3500,-
+10,"d","  Colorado",1130,1150,1100,1080,1100,1.9
+10,"d","  Idaho",2480,2500,2200,2100,2050,-2.4
+10,"d","  Montana",830,900,700,700,710,1.4
+10,"d","  Nevada 2/",980,1000,1000,1000,1000,-
+10,"d","  New Mexico 2/",460,500,480,480,500,4.2
+10,"d","  Utah 2/",1730,1850,1800,1810,1800,-0.6
+10,"d","  Wyoming",490,560,520,520,540,3.8
+10,"d","",,,,,,
+10,"d","Pacific",3660,3970,4010,4090,4090,-
+10,"d","  California",5960,6440,6600,6700,6600,-1.5
+10,"d","  Oregon",1720,1900,1800,1900,2000,5.3
+10,"d","  Washington",1850,2020,2000,2050,2090,2.0
+10,"d","",,,,,,
+10,"d","United States 3/",2010,2170,2110,2200,2350,6.8
+10,"c",""
+10,"f","-  Represents zero."
+10,"f","1/  See page 18 for definition of Regions."
+10,"f","2/ Excludes American Indian Reservation land."
+10,"f","3/  Excludes Alaska and Hawaii."

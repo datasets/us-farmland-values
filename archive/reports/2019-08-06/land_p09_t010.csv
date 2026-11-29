@@ -1,0 +1,42 @@
+10,"t","Land Values 2019 Summary: Released August 6, 2019, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+10,"t","Farm Real Estate Average Value per Acre – Regions, States, and United States: 2015-2019  (continued)"
+10,"h","","","","","","",""
+10,"h","","","","","","","Change"
+10,"h","Region and State","2015","2016","2017","2018","2019","2018-2019"
+10,"h","","","","","","",""
+10,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+10,"d","Southeast",3740,3830,3990,4050,4090,1.0
+10,"d","  Alabama",2710,2820,2910,2980,3100,4.0
+10,"d","  Florida",5480,5510,5860,5900,5950,0.8
+10,"d","  Georgia",3270,3410,3560,3510,3470,-1.1
+10,"d","  South Carolina",3130,3180,3240,3310,3400,2.7
+10,"d","",,,,,,
+10,"d","Delta States",2790,2830,2920,3000,3100,3.3
+10,"d","  Arkansas",3020,3000,3110,3160,3320,5.1
+10,"d","  Louisiana",2780,2870,2960,3040,3120,2.6
+10,"d","  Mississippi",2500,2590,2660,2740,2800,2.2
+10,"d","",,,,,,
+10,"d","Southern Plains",1810,1810,1880,2000,2070,3.5
+10,"d","  Oklahoma",1630,1690,1750,1800,1870,3.9
+10,"d","  Texas",1860,1840,1920,2050,2120,3.4
+10,"d","",,,,,,
+10,"d","Mountain",1130,1140,1170,1200,1220,1.7
+10,"d","  Arizona 1/",3620,3570,3770,3780,3800,0.5
+10,"d","  Colorado",1500,1500,1540,1560,1570,0.6
+10,"d","  Idaho",2530,2590,2730,2870,3000,4.5
+10,"d","  Montana",888,898,917,916,915,-0.1
+10,"d","  Nevada 1/",1080,1040,1020,1020,1020,-
+10,"d","  New Mexico 1/",523,540,558,565,570,0.9
+10,"d","  Utah 1/",2130,2160,2230,2310,2420,4.8
+10,"d","  Wyoming",686,699,712,726,740,1.9
+10,"d","",,,,,,
+10,"d","Pacific",4800,4960,5440,5610,5900,5.2
+10,"d","  California",7820,8080,8970,9350,10000,7.0
+10,"d","  Oregon",2140,2240,2360,2430,2500,2.9
+10,"d","  Washington",2590,2680,2760,2840,2820,-0.7
+10,"d","",,,,,,
+10,"d","United States 2/",3000,2990,3030,3100,3160,1.9
+10,"c",""
+10,"f","-  Represents zero."
+10,"f","1/ Excludes American Indian Reservation land."
+10,"f","2/ Excludes Alaska and Hawaii."

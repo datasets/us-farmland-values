@@ -1,0 +1,73 @@
+{
+  "name": "us-farmland-values",
+  "title": "US Farmland Values per Acre by State, 1997-2026 (USDA NASS)",
+  "description": "Average value per acre of US farm real estate (land and buildings), cropland (all, irrigated and non-irrigated) and pasture, for each state, the ten USDA farm production regions and the 48 contiguous states, every year from 1997 to 2026, in nominal US dollars as published. Source: USDA National Agricultural Statistics Service (NASS), Land Values annual summaries (August 2001 to July 2026), taking each year from the most recent report that publishes it.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: work of the US federal government (17 U.S.C. 105: \"Copyright protection under this title is not available for any work of the United States Government\"). Please cite USDA National Agricultural Statistics Service as the source.",
+      "path": "https://www.govinfo.gov/link/uscode/17/105?type=usc&year=mostrecent&link-type=html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "USDA National Agricultural Statistics Service, Land Values (Agricultural Land Values) annual summaries, 2001-2026, via the ESMIS repository of the National Agricultural Library",
+      "path": "https://esmis.nal.usda.gov/publication/agricultural-land-values"
+    },
+    {
+      "title": "USDA NASS, Land Values 2026 Summary, released 31 July 2026 (CSV tables)",
+      "path": "https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.zip"
+    }
+  ],
+  "upkeep": { "mode": "frozen", "snapshot": "2026-11-29" },
+  "resources": [
+    {
+      "path": "data/farmland-values.csv",
+      "name": "farmland-values",
+      "title": "Average value per acre of US farm real estate, cropland and pasture, by state, region and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "year", "type": "integer", "description": "Year the value applies to, 1997 to 2026." },
+          { "name": "geography", "type": "string", "description": "State name, USDA farm production region (Northeast, Lake States, Corn Belt, Northern Plains, Appalachian, Southeast, Delta States, Southern Plains, Mountain, Pacific), 'Other Northeast states' (small Northeast states NASS published together; see note for which), or 'United States' (the 48 contiguous states)." },
+          { "name": "geography_type", "type": "string", "description": "country, region, state_group or state.", "constraints": { "enum": ["country", "region", "state_group", "state"] } },
+          { "name": "state_code", "type": "string", "description": "Two-letter postal code for a state; empty otherwise." },
+          { "name": "land_type", "type": "string", "description": "farm_real_estate (all land and buildings used for agricultural production, including dwellings), cropland (all cropland), cropland_irrigated, cropland_non_irrigated or pasture (pasture, grazing and grassland). Irrigated and non-irrigated cropland are published only for states with significant irrigated acreage.", "constraints": { "enum": ["farm_real_estate", "cropland", "cropland_irrigated", "cropland_non_irrigated", "pasture"] } },
+          { "name": "usd_per_acre", "type": "number", "description": "Average value per acre in US dollars of the time (nominal, not adjusted for inflation), as published by NASS. Empty where NASS withheld or did not publish the value (see note)." },
+          { "name": "report_released", "type": "date", "description": "Release date of the NASS Land Values report the value is taken from: the most recent report that publishes this land type for this year." },
+          { "name": "note", "type": "string", "description": "Why a value is missing (withheld to avoid disclosing individual operations, or not published), and NASS footnotes on the row (e.g. excludes American Indian reservation land; which states 'Other Northeast states' includes; the United States figure excludes Alaska and Hawaii). Empty otherwise." }
+        ],
+        "primaryKey": ["year", "geography", "land_type"]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "us-farmland-values-chart",
+      "title": "US average value per acre: farm real estate, cropland and pasture, 1997-2026 (nominal dollars)",
+      "resources": ["farmland-values"],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          { "filter": "datum.geography == 'United States'" },
+          { "calculate": "datum.land_type == 'farm_real_estate' ? 'Farm real estate (land and buildings)' : datum.land_type == 'cropland' ? 'Cropland' : 'Pasture'", "as": "series" }
+        ],
+        "mark": { "type": "line", "point": true, "strokeWidth": 1.5 },
+        "encoding": {
+          "x": { "field": "year", "type": "ordinal", "axis": { "title": null, "labelAngle": 0, "values": [1997, 2002, 2007, 2012, 2017, 2022, 2026] } },
+          "y": { "field": "usd_per_acre", "type": "quantitative", "axis": { "title": "US dollars per acre (nominal)" } },
+          "color": { "field": "series", "type": "nominal", "title": null, "sort": ["Cropland", "Farm real estate (land and buildings)", "Pasture"] },
+          "tooltip": [
+            { "field": "year", "type": "ordinal", "title": "Year" },
+            { "field": "series", "type": "nominal", "title": "Land" },
+            { "field": "usd_per_acre", "type": "quantitative", "title": "US$ per acre", "format": "," }
+          ]
+        }
+      }
+    }
+  ]
+}

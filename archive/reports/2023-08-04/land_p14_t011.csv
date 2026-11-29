@@ -1,0 +1,44 @@
+11,"t","Land Values 2023 Summary: Released August 4, 2023, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+11,"t","Cropland Average Value per Acre – Regions, States, and United States: 2019-2023 (continued)"
+11,"h","","","","","","",""
+11,"h","","","","","","","Change"
+11,"h","Region and State","2019","2020","2021","2022","2023","2022-2023"
+11,"h","","","","","","",""
+11,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+11,"d","Southeast",4120,4180,4290,4690,5060,7.9
+11,"d","  Alabama",3430,3500,3550,3900,3980,2.1
+11,"d","  Florida",7190,7190,7300,7960,8760,10.1
+11,"d","  Georgia",3210,3320,3480,3820,4200,9.9
+11,"d","  South Carolina",2830,2830,2900,3150,3300,4.8
+11,"d","",,,,,,
+11,"d","Delta States",2920,2960,3010,3190,3260,2.2
+11,"d","  Arkansas",2850,2880,2930,3110,3180,2.3
+11,"d","  Louisiana",2880,2930,2980,3180,3240,1.9
+11,"d","  Mississippi",3080,3100,3150,3340,3410,2.1
+11,"d","",,,,,,
+11,"d","Southern Plains",1860,1930,2050,2310,2480,7.4
+11,"d","  Oklahoma",1670,1690,1810,2030,2210,8.9
+11,"d","  Texas",1930,2030,2150,2420,2590,7.0
+11,"d","",,,,,,
+11,"d","Mountain",1980,2010,2100,2320,2410,3.9
+11,"d","  Arizona 2/",7600,7650,7700,8350,8600,3.0
+11,"d","  Colorado",2160,2200,2240,2480,2610,5.2
+11,"d","  Idaho",3930,4070,4450,4950,5200,5.1
+11,"d","  Montana",1040,1030,1050,1160,1170,0.9
+11,"d","  Nevada 2/","(D)","(D)","(D)","(D)","(D)","(X)"
+11,"d","  New Mexico 2/",1550,1600,1660,1790,1810,1.1
+11,"d","  Utah 2/",3970,4040,4190,4550,4700,3.3
+11,"d","  Wyoming",1520,1540,1600,1720,1840,7.0
+11,"d","",,,,,,
+11,"d","Pacific",7190,7240,7740,8580,8800,2.6
+11,"d","  California",12830,12900,13860,15410,15880,3.0
+11,"d","  Oregon",3080,3120,3310,3650,3720,1.9
+11,"d","  Washington",2630,2610,2700,2940,3000,2.0
+11,"d","",,,,,,
+11,"d","United States 3/",4100,4100,4420,5050,5460,8.1
+11,"c",""
+11,"f","(D)  Withheld to avoid disclosing data for individual operations."
+11,"f","(X)  Not applicable."
+11,"f","1/ Includes: Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, and Vermont."
+11,"f","2/ Excludes American Indian Reservation land."
+11,"f","3/ Excludes Alaska and Hawaii."

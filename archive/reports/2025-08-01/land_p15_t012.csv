@@ -1,0 +1,43 @@
+12,"t","Land Values 2021 Summary: Released August 1, 2025, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+12,"t","Pasture Average Value per Acre – Regions, States, and United States: 2021-2025 (continued)"
+12,"h","","","","","","",""
+12,"h","","","","","","","Change"
+12,"h","Region and State","2021","2022","2023","2024","2025","2024-2025"
+12,"h","","","","","","",""
+12,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+12,"d","Southeast",4410,4660,4980,5510,5720,3.8
+12,"d","  Alabama",2720,3000,3140,3330,3400,2.1
+12,"d","  Florida",5600,5800,6300,7100,7400,4.2
+12,"d","  Georgia",4020,4310,4510,4700,4900,4.3
+12,"d","  South Carolina",3530,3800,4030,4150,4300,3.6
+12,"d","",,,,,,
+12,"d","Delta States",2820,3050,3160,3250,3360,3.4
+12,"d","  Arkansas",2840,3050,3160,3270,3370,3.1
+12,"d","  Louisiana",3000,3170,3280,3360,3490,3.9
+12,"d","  Mississippi",2630,2920,3050,3120,3220,3.2
+12,"d","",,,,,,
+12,"d","Southern Plains",1690,1900,2030,2160,2260,4.6
+12,"d","  Oklahoma",1550,1720,1830,2000,2100,5.0
+12,"d","  Texas",1720,1940,2070,2200,2300,4.5
+12,"d","",,,,,,
+12,"d","Mountain",756,841,884,912,946,3.7
+12,"d","  Arizona 1/","(D)","(D)","(D)","(D)",950,"(X)"
+12,"d","  Colorado",924,1010,1080,1100,1150,4.5
+12,"d","  Idaho",1800,2120,2240,2310,2400,3.9
+12,"d","  Montana",741,835,882,890,920,3.4
+12,"d","  Nevada 1/","(D)","(D)","(D)","(D)",850,"(X)"
+12,"d","  New Mexico 1/",466,518,539,600,630,5.0
+12,"d","  Utah 1/",1450,1585,1695,1800,1900,5.6
+12,"d","  Wyoming",646,712,737,740,755,2.0
+12,"d","",,,,,,
+12,"d","Pacific",1900,2180,2290,2370,2450,3.4
+12,"d","  California",3210,3730,3860,3930,4080,3.8
+12,"d","  Oregon",878,971,1020,1050,1080,2.9
+12,"d","  Washington",794,886,919,940,960,2.1
+12,"d","",,,,,,
+12,"d","United States 2/",1470,1630,1740,1830,1920,4.9
+12,"c",""
+12,"f","(D)  Withheld to avoid disclosing data for individual operations."
+12,"f","(X)  Not applicable."
+12,"f","1/ Excludes American Indian Reservation land."
+12,"f","2/ Excludes Alaska and Hawaii."

@@ -1,0 +1,45 @@
+11,"t","Land Values 2019 Summary: Released August 6, 2019, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+11,"t","Cropland Average Value per Acre – Regions, States, and United States: 2015-2019  (continued)"
+11,"h","","","","","","",""
+11,"h","","","","","","","Change"
+11,"h","Region and State","2015","2016","2017","2018","2019","2018-2019"
+11,"h","","","","","","",""
+11,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+11,"d","Southeast",3840,4030,4060,4160,4120,-1.0
+11,"d","  Alabama",2940,3080,3170,3300,3430,3.9
+11,"d","  Florida",6660,6860,6940,7040,7190,2.1
+11,"d","  Georgia",3160,3420,3430,3430,3210,-6.4
+11,"d","  South Carolina",2560,2610,2700,2790,2830,1.4
+11,"d","",,,,,,
+11,"d","Delta States",2600,2690,2770,2840,2920,2.8
+11,"d","  Arkansas",2600,2660,2730,2780,2850,2.5
+11,"d","  Louisiana",2480,2590,2700,2790,2880,3.2
+11,"d","  Mississippi",2700,2810,2900,3000,3080,2.7
+11,"d","",,,,,,
+11,"d","Southern Plains",1690,1700,1780,1820,1860,2.2
+11,"d","  Oklahoma",1520,1530,1590,1630,1670,2.5
+11,"d","  Texas",1760,1770,1850,1890,1930,2.1
+11,"d","",,,,,,
+11,"d","Mountain",1780,1820,1860,1910,1980,3.7
+11,"d","  Arizona 2/",7970,7800,7720,7610,7600,-0.1
+11,"d","  Colorado",1990,2020,2070,2100,2160,2.9
+11,"d","  Idaho",3280,3420,3570,3740,3930,5.1
+11,"d","  Montana",995,1010,1010,1020,1040,2.0
+11,"d","  Nevada 2/",2550,"(D)","(D)","(D)","(D)","(X)"
+11,"d","  New Mexico 2/",1480,1500,1560,1580,1550,-1.9
+11,"d","  Utah 2/",3430,3530,3690,3830,3970,3.7
+11,"d","  Wyoming",1420,1450,1460,1490,1520,2.0
+11,"d","",,,,,,
+11,"d","Pacific",6190,6350,6650,6830,7190,5.3
+11,"d","  California",10850,11160,11630,12170,12830,5.4
+11,"d","  Oregon",2630,2780,2920,3000,3080,2.7
+11,"d","  Washington",2530,2590,2660,2630,2630,-
+11,"d","",,,,,,
+11,"d","United States 3/",4100,4040,4030,4050,4100,1.2
+11,"c",""
+11,"f","-  Represents zero."
+11,"f","(D)  Withheld to avoid disclosing data for individual operations."
+11,"f","(X)  Not applicable."
+11,"f","1/ Includes: Connecticut, Maine, Massachusetts, New Hampshire, Rhode Island, and Vermont."
+11,"f","2/ Excludes American Indian Reservation land."
+11,"f","3/ Excludes Alaska and Hawaii."

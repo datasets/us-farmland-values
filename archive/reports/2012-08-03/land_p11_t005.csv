@@ -1,0 +1,39 @@
+5,"t","Land Values 2012 Summary: Released August 3, 2012, by the National Agricultural Statistics Service (NASS), Agricultural Statistics Board, United States Department of Agriculture (USDA)."
+5,"t","Pasture Average Value per Acre – Region, State, and United States: 2008-2012"
+5,"h","","","","","","",""
+5,"h","","","","","","","Change"
+5,"h","Region and State 1/","2008","2009","2010","2011","2012","2011-2012"
+5,"h","","","","","","",""
+5,"u","","(dollars)","(dollars)","(dollars)","(dollars)","(dollars)","(percent)"
+5,"d","Northeast",3480,3270,3170,3210,3230,0.6
+5,"d","  New Jersey",16500,14900,14200,13900,13500,-2.9
+5,"d","  New York",1100,1050,1100,1200,1250,4.2
+5,"d","  Pennsylvania",3100,2600,2500,2600,2600,-
+5,"d","  Other States 2/",6370,6060,5820,5750,5780,0.5
+5,"d","",,,,,,
+5,"d","Lake",1840,1790,1780,1800,1870,3.9
+5,"d","  Michigan",2630,2550,2400,2500,2500,-
+5,"d","  Minnesota",1480,1400,1400,1400,1500,7.1
+5,"d","  Wisconsin",2130,2050,2050,2090,2130,1.9
+5,"d","",,,,,,
+5,"d","Corn Belt",2090,1950,1970,2100,2280,8.6
+5,"d","  Illinois",2550,2400,2600,2800,3100,10.7
+5,"d","  Indiana",2510,2430,2410,2500,2600,4.0
+5,"d","  Iowa",2070,1880,2100,2650,3000,13.2
+5,"d","  Missouri",1800,1700,1660,1700,1820,7.1
+5,"d","  Ohio",3200,3050,3000,3000,3200,6.7
+5,"d","",,,,,,
+5,"d","Northern Plains",516,496,519,556,678,21.9
+5,"d","  Kansas",750,750,790,810,950,17.3
+5,"d","  Nebraska",480,450,475,530,660,24.5
+5,"d","  North Dakota",350,350,370,410,490,19.5
+5,"d","  South Dakota",470,430,440,470,590,25.5
+5,"d","",,,,,,
+5,"d","Appalachian",3620,3400,3320,3300,3250,-1.5
+5,"d","  Kentucky",2570,2420,2440,2420,2450,1.2
+5,"d","  North Carolina",4870,4600,4500,4730,4400,-7.0
+5,"d","  Tennessee",3880,3650,3600,3600,3580,-0.6
+5,"d","  Virginia",4830,4800,4500,4200,4100,-2.4
+5,"d","  West Virginia",1950,1900,1900,2100,2100,-
+5,"c",""
+5,"c","See footnote(s) at end of table.","--continued"

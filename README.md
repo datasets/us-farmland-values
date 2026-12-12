@@ -1,4 +1,4 @@
-USDA NASS annual farmland value estimates per acre in nominal US dollars, 1997–2026. Covers the contiguous states, regions and contiguous-US aggregate, with narrower irrigated-cropland coverage. Frozen report snapshot; some estimates are grouped or withheld.
+US cropland was worth about $6,000 an acre on average in 2026, up by nearly half since 2020 and almost five times its 1997 value, before inflation. Average value per acre of farm real estate, cropland and pasture in each of the 48 contiguous states, every year since 1997, from the US Department of Agriculture.
 
 ## Coverage and sources
 

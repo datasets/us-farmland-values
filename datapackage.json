@@ -1,7 +1,7 @@
 {
   "name": "us-farmland-values",
-  "title": "US Farmland Values per Acre by State, 1997–2026 (USDA)",
-  "description": "USDA NASS annual farmland value estimates per acre in nominal US dollars, 1997–2026. Covers the contiguous states, regions and contiguous-US aggregate, with narrower irrigated-cropland coverage. Frozen report snapshot; some estimates are grouped or withheld.",
+  "title": "US farmland values per acre by state since 1997",
+  "description": "US cropland was worth about $6,000 an acre on average in 2026, up by nearly half since 2020 and almost five times its 1997 value, before inflation. Average value per acre of farm real estate, cropland and pasture in each of the 48 contiguous states, every year since 1997, from the US Department of Agriculture.",
   "status": "structured",
   "licenses": [
     {
@@ -20,7 +20,10 @@
       "path": "https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.zip"
     }
   ],
-  "upkeep": { "mode": "frozen", "snapshot": "2026-11-29" },
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-11-29"
+  },
   "resources": [
     {
       "path": "data/farmland-values.csv",
@@ -30,43 +33,182 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "year", "type": "integer", "description": "Year the value applies to, 1997 to 2026." },
-          { "name": "geography", "type": "string", "description": "State name, USDA farm production region (Northeast, Lake States, Corn Belt, Northern Plains, Appalachian, Southeast, Delta States, Southern Plains, Mountain, Pacific), 'Other Northeast states' (small Northeast states NASS published together; see note for which), or 'United States' (the 48 contiguous states)." },
-          { "name": "geography_type", "type": "string", "description": "country, region, state_group or state.", "constraints": { "enum": ["country", "region", "state_group", "state"] } },
-          { "name": "state_code", "type": "string", "description": "Two-letter postal code for a state; empty otherwise." },
-          { "name": "land_type", "type": "string", "description": "farm_real_estate (all land and buildings used for agricultural production, including dwellings), cropland (all cropland), cropland_irrigated, cropland_non_irrigated or pasture (pasture, grazing and grassland). Irrigated and non-irrigated cropland are published only for states with significant irrigated acreage.", "constraints": { "enum": ["farm_real_estate", "cropland", "cropland_irrigated", "cropland_non_irrigated", "pasture"] } },
-          { "name": "usd_per_acre", "type": "number", "description": "Average value per acre in US dollars of the time (nominal, not adjusted for inflation), as published by NASS. Empty where NASS withheld or did not publish the value (see note)." },
-          { "name": "report_released", "type": "date", "description": "Release date of the NASS Land Values report the value is taken from: the most recent report that publishes this land type for this year." },
-          { "name": "note", "type": "string", "description": "Why a value is missing (withheld to avoid disclosing individual operations, or not published), and NASS footnotes on the row (e.g. excludes American Indian reservation land; which states 'Other Northeast states' includes; the United States figure excludes Alaska and Hawaii). Empty otherwise." }
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year the value applies to, 1997 to 2026."
+          },
+          {
+            "name": "geography",
+            "type": "string",
+            "description": "State name, USDA farm production region (Northeast, Lake States, Corn Belt, Northern Plains, Appalachian, Southeast, Delta States, Southern Plains, Mountain, Pacific), 'Other Northeast states' (small Northeast states NASS published together; see note for which), or 'United States' (the 48 contiguous states)."
+          },
+          {
+            "name": "geography_type",
+            "type": "string",
+            "description": "country, region, state_group or state.",
+            "constraints": {
+              "enum": [
+                "country",
+                "region",
+                "state_group",
+                "state"
+              ]
+            }
+          },
+          {
+            "name": "state_code",
+            "type": "string",
+            "description": "Two-letter postal code for a state; empty otherwise."
+          },
+          {
+            "name": "land_type",
+            "type": "string",
+            "description": "farm_real_estate (all land and buildings used for agricultural production, including dwellings), cropland (all cropland), cropland_irrigated, cropland_non_irrigated or pasture (pasture, grazing and grassland). Irrigated and non-irrigated cropland are published only for states with significant irrigated acreage.",
+            "constraints": {
+              "enum": [
+                "farm_real_estate",
+                "cropland",
+                "cropland_irrigated",
+                "cropland_non_irrigated",
+                "pasture"
+              ]
+            }
+          },
+          {
+            "name": "usd_per_acre",
+            "type": "number",
+            "description": "Average value per acre in US dollars of the time (nominal, not adjusted for inflation), as published by NASS. Empty where NASS withheld or did not publish the value (see note)."
+          },
+          {
+            "name": "report_released",
+            "type": "date",
+            "description": "Release date of the NASS Land Values report the value is taken from: the most recent report that publishes this land type for this year."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Why a value is missing (withheld to avoid disclosing individual operations, or not published), and NASS footnotes on the row (e.g. excludes American Indian reservation land; which states 'Other Northeast states' includes; the United States figure excludes Alaska and Hawaii). Empty otherwise."
+          }
         ],
-        "primaryKey": ["year", "geography", "land_type"]
+        "primaryKey": [
+          "year",
+          "geography",
+          "land_type"
+        ]
       }
     }
   ],
   "views": [
     {
       "name": "us-farmland-values-chart",
-      "title": "US average value per acre: farm real estate, cropland and pasture, 1997-2026 (nominal dollars)",
-      "resources": ["farmland-values"],
-      "specType": "vega-lite",
+      "title": "US cropland values have risen by nearly half since 2020, to about $6,000 an acre",
+      "description": "Average value of an acre of US cropland, in dollars of the time (not adjusted for inflation), 48 contiguous states.",
+      "resources": [
+        "farmland-values"
+      ],
+      "specType": "plot",
       "spec": {
-        "width": "container",
-        "height": 340,
-        "transform": [
-          { "filter": "datum.geography == 'United States'" },
-          { "calculate": "datum.land_type == 'farm_real_estate' ? 'Farm real estate (land and buildings)' : datum.land_type == 'cropland' ? 'Cropland' : 'Pasture'", "as": "series" }
-        ],
-        "mark": { "type": "line", "point": true, "strokeWidth": 1.5 },
-        "encoding": {
-          "x": { "field": "year", "type": "ordinal", "axis": { "title": null, "labelAngle": 0, "values": [1997, 2002, 2007, 2012, 2017, 2022, 2026] } },
-          "y": { "field": "usd_per_acre", "type": "quantitative", "axis": { "title": "US dollars per acre (nominal)" } },
-          "color": { "field": "series", "type": "nominal", "title": null, "sort": ["Cropland", "Farm real estate (land and buildings)", "Pasture"] },
-          "tooltip": [
-            { "field": "year", "type": "ordinal", "title": "Year" },
-            { "field": "series", "type": "nominal", "title": "Land" },
-            { "field": "usd_per_acre", "type": "quantitative", "title": "US$ per acre", "format": "," }
-          ]
-        }
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            7000
+          ],
+          "tickFormat": "$,d",
+          "label": "US dollars per acre"
+        },
+        "marks": [
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "usd_per_acre",
+            "filter": [
+              {
+                "field": "geography",
+                "eq": "United States"
+              },
+              {
+                "field": "land_type",
+                "eq": "cropland"
+              }
+            ],
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "usd_per_acre",
+            "filter": [
+              {
+                "field": "geography",
+                "eq": "United States"
+              },
+              {
+                "field": "land_type",
+                "eq": "cropland"
+              }
+            ],
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1997,
+                "usd_per_acre": 1270,
+                "label": "1997: $1,270"
+              }
+            ],
+            "x": "year",
+            "y": "usd_per_acre",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dy": -10
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2020,
+                "usd_per_acre": 4060,
+                "label": "2020: $4,060"
+              }
+            ],
+            "x": "year",
+            "y": "usd_per_acre",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dy": 16
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2026,
+                "usd_per_acre": 6020,
+                "label": "2026: $6,020"
+              }
+            ],
+            "x": "year",
+            "y": "usd_per_acre",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": -10
+          }
+        ]
       }
     }
   ]

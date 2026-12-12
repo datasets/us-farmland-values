@@ -174,7 +174,7 @@
             "text": "label",
             "fontSize": 11,
             "textAnchor": "start",
-            "dy": -10
+            "dy": -20
           },
           {
             "type": "text",

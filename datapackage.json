@@ -1,7 +1,7 @@
 {
   "name": "us-farmland-values",
   "title": "US farmland values per acre by state since 1997",
-  "description": "US cropland was worth about $6,000 an acre on average in 2026, up by nearly half since 2020 and almost five times its 1997 value, before inflation. Average value per acre of farm real estate, cropland and pasture in each of the 48 contiguous states, every year since 1997, from the US Department of Agriculture.",
+  "description": "US cropland was worth about $6,000 an acre on average in 2026, up by nearly half since 2020 and almost five times its 1997 value, before inflation. Average value per acre of farm real estate, cropland and pasture in the 48 contiguous states since 1997, from the US Department of Agriculture; for the six New England states, cropland and pasture have separate figures only for 2025 and 2026.",
   "status": "structured",
   "licenses": [
     {
